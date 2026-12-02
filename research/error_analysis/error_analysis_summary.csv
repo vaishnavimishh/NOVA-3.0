@@ -1,0 +1,7 @@
+measurement,value
+Total predictions,4317.0
+Total errors,636.0
+FAKE predicted as REAL,274.0
+REAL predicted as FAKE,362.0
+Average words in correct headlines,11.426786199402336
+Average words in incorrect headlines,10.9937106918239

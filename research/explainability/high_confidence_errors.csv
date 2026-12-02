@@ -1,0 +1,337 @@
+title,label,source,actual,predicted,fake_probability,real_probability,confidence,correct
+Alex Rodriguez Recording Album,FAKE,GossipCop,FAKE,REAL,0.08483615,0.9151639,0.9151639,False
+Every Political Moment at the 2017 Emmy Awards,FAKE,GossipCop,FAKE,REAL,0.035610866,0.96438915,0.96438915,False
+‘The Rock’ Bags $1M to Promote New Film on Social Media,FAKE,GossipCop,FAKE,REAL,0.02010219,0.9798978,0.9798978,False
+"Mom applies a remedy to her baby, moments later he dies. Be careful with this, moms!",FAKE,PolitiFact,FAKE,REAL,0.03000319,0.9699968,0.9699968,False
+Heidi Klum's Bikini Body Takes A Lot Of Work & Her Boyfriend Is Over Hearing About It,FAKE,GossipCop,FAKE,REAL,0.043153577,0.9568465,0.9568465,False
+Beyonce’s Dad Mathew Knowles Confirms Twins’ Birth,REAL,GossipCop,REAL,FAKE,0.925084,0.07491601,0.925084,False
+Hoda Kotb Says She Still 'Keeps in Touch' with Matt Lauer After His Today Show Firing,FAKE,GossipCop,FAKE,REAL,0.029334245,0.97066575,0.97066575,False
+Ellen DeGeneres and Portia de Rossi Evacuate California Home Amid Wildfire Threat,REAL,GossipCop,REAL,FAKE,0.9807287,0.019271351,0.9807287,False
+"Washington Post: Breaking News, World, US, DC News & Analysis",REAL,PolitiFact,REAL,FAKE,0.9192472,0.0807528,0.9192472,False
+"Summer Music Preview: Drake, Nicki Minaj, Ariana Grande, and So Much Kanye",FAKE,GossipCop,FAKE,REAL,0.022468248,0.9775318,0.9775318,False
+Angelina Jolie bonds with Jon Voight over family dinner,REAL,GossipCop,REAL,FAKE,0.9455947,0.054405294,0.9455947,False
+Caitlyn Jenner: Rob Kardashian Was ‘Stupid’ for Social Media Rant,REAL,GossipCop,REAL,FAKE,0.9865285,0.013471508,0.9865285,False
+"Miley Cyrus, Lady Gaga Targeted by L.A. Street Artist Ahead of Grammys",FAKE,GossipCop,FAKE,REAL,0.030190341,0.96980965,0.96980965,False
+ABC News: ABC News,REAL,PolitiFact,REAL,FAKE,0.9552399,0.044760134,0.9552399,False
+Inside Kim Kardashian’s Decision to Return to Paris 2 Years After Her Robbery,REAL,GossipCop,REAL,FAKE,0.9513782,0.048621785,0.9513782,False
+"In final speech, emotional Michelle Obama tells young people ‘don’t be afraid'",FAKE,GossipCop,FAKE,REAL,0.064093575,0.9359064,0.9359064,False
+"Mila Kunis, Ashton Kutcher name baby boy Dimitri",REAL,GossipCop,REAL,FAKE,0.93056726,0.069432676,0.93056726,False
+"Kanye West quits social media (again), after Trump rant and inflammatory slavery remarks",REAL,GossipCop,REAL,FAKE,0.96358925,0.036410764,0.96358925,False
+Here's What Really Happened When JFK Jr. Met Princess Diana,FAKE,GossipCop,FAKE,REAL,0.070183426,0.92981654,0.92981654,False
+Kim Kardashian Thinks North West Would Make a Better President Than Trump,REAL,GossipCop,REAL,FAKE,0.9482294,0.05177058,0.9482294,False
+Beyoncé and Jay-Z: A Love Story That Was Destined to Last,REAL,GossipCop,REAL,FAKE,0.9205855,0.07941455,0.9205855,False
+Royal Fans Think Charles Isn't Harry's Real Father — and Diana's Ex-Lover Has Something to Say About It,FAKE,GossipCop,FAKE,REAL,0.059719272,0.9402807,0.9402807,False
+Kourtney Kardashian Needs Scott Disick to Be ''Consistent'' Before Getting Back Together: ''We're Not Working on Things Right Now'',REAL,GossipCop,REAL,FAKE,0.9571934,0.04280662,0.9571934,False
+Prince Harry Takes Meghan Markle for Tea at the Palace to Meet Queen Elizabeth: Report,REAL,GossipCop,REAL,FAKE,0.9790785,0.020921558,0.9790785,False
+The New Celebrity Apprentice,FAKE,GossipCop,FAKE,REAL,0.031233955,0.96876603,0.96876603,False
+News Stories,REAL,GossipCop,REAL,FAKE,0.92481637,0.07518358,0.92481637,False
+The Differences Standing Between Justin Bieber and Selena Gomez,REAL,GossipCop,REAL,FAKE,0.97203493,0.02796512,0.97203493,False
+Angelina Jolie is no longer the saint she set out to be,REAL,GossipCop,REAL,FAKE,0.9795945,0.020405496,0.9795945,False
+Rob Kardashian’s Family Is “Very Disappointed” In Him After His Wild Social Media Rant Regarding Blac Chyna,REAL,GossipCop,REAL,FAKE,0.9013067,0.09869338,0.9013067,False
+Gwyneth Paltrow Is Reportedly Signing a Prenup to Protect Her Kids,REAL,GossipCop,REAL,FAKE,0.937502,0.06249799,0.937502,False
+Selena Gomez Has 'Completely Moved On' From Justin Bieber,REAL,GossipCop,REAL,FAKE,0.9632301,0.036769956,0.9632301,False
+Baby number two for Justin Timberlake and Jessica Biel,FAKE,GossipCop,FAKE,REAL,0.02907035,0.9709297,0.9709297,False
+Wings of Fury: From Vietnam to the Gulf War the Astonishing True,FAKE,GossipCop,FAKE,REAL,0.03181161,0.9681884,0.9681884,False
+14 Fascinating Stories Of Cops Who Went Undercover For Years,FAKE,GossipCop,FAKE,REAL,0.076378405,0.92362154,0.92362154,False
+"Audrina Patridge Files for Divorce, Gets Restraining Order Against Husband (UPDATE)",FAKE,GossipCop,FAKE,REAL,0.036403973,0.963596,0.963596,False
+Sergey Brin and Amanda Rosenberg: Inside the Google Co-Founder’s Romance with the Google Glass Marketing Manager,FAKE,GossipCop,FAKE,REAL,0.08560369,0.91439635,0.91439635,False
+Is Selena Gomez Shopping Justin Bieber’s Closet?,REAL,GossipCop,REAL,FAKE,0.9901433,0.009856691,0.9901433,False
+Paris Hilton and Nicole Richie reunite and ask fans if The Simple Life should return,FAKE,GossipCop,FAKE,REAL,0.035258826,0.9647412,0.9647412,False
+Oprah Winfrey says she is waiting for 'sign from God' to run for US president,FAKE,GossipCop,FAKE,REAL,0.039710253,0.9602897,0.9602897,False
+Nicole Kidman reveals creepy secret: 'I eat bugs',REAL,GossipCop,REAL,FAKE,0.92507136,0.074928656,0.92507136,False
+"Barbra Streisand Talks #MeToo, 'A Star Is Born' Remake With Lady Gaga",FAKE,GossipCop,FAKE,REAL,0.018673338,0.98132664,0.98132664,False
+"Rob Kardashian, Blac Chyna settle part of their toxic dispute",REAL,GossipCop,REAL,FAKE,0.9597942,0.040205806,0.9597942,False
+Blake Shelton teaches Gwen Stefani's son how to drive,REAL,GossipCop,REAL,FAKE,0.9212434,0.07875655,0.9212434,False
+Julia Roberts joins Instagram with a simple message of love,FAKE,GossipCop,FAKE,REAL,0.034118667,0.96588135,0.96588135,False
+Jay-Z on His ‘Complicated Relationship’ With Kanye West,REAL,GossipCop,REAL,FAKE,0.9509715,0.04902851,0.9509715,False
+Here's Why Justin Bieber and Baskin Champion's Relationship Cooled Down,REAL,GossipCop,REAL,FAKE,0.93834627,0.06165381,0.93834627,False
+List of Punk'd episodes,FAKE,GossipCop,FAKE,REAL,0.017365394,0.9826346,0.9826346,False
+Brad Pitt: How the Actor Is Moving On After Split With Angelina Jolie,REAL,GossipCop,REAL,FAKE,0.9818541,0.018145837,0.9818541,False
+Pure Dancing with the Stars,FAKE,GossipCop,FAKE,REAL,0.0263746,0.97362536,0.97362536,False
+Shania Twain,REAL,GossipCop,REAL,FAKE,0.9550149,0.044985123,0.9550149,False
+Miley Cyrus Thanks Mike Will Made-It On Fourth Anniversary Of 'We Can’t Stop',FAKE,GossipCop,FAKE,REAL,0.04916535,0.9508346,0.9508346,False
+Spooky Sounds & Strange Shadows! Keith & Nicole’s Dream Home Haunted By King Of Pop,FAKE,GossipCop,FAKE,REAL,0.06348463,0.9365154,0.9365154,False
+Miranda Lambert and Blake Shelton's friends say it was HIM who wanted to divorce,REAL,GossipCop,REAL,FAKE,0.9610122,0.038987786,0.9610122,False
+Stars Mock Donald Trump for Claiming He Turned Down Time's Person of the Year Title,REAL,GossipCop,REAL,FAKE,0.98363966,0.016360313,0.98363966,False
+Beyonce and Jay Z Relationship Timeline,REAL,GossipCop,REAL,FAKE,0.9686007,0.03139932,0.9686007,False
+Surprise! Daniel Tosh Has Been Secretly Married for Two Years: Report,REAL,GossipCop,REAL,FAKE,0.99051356,0.00948643,0.99051356,False
+Is Scarlett Johansson Hooking Up With SNL’s Colin Jost?,REAL,GossipCop,REAL,FAKE,0.99077964,0.009220393,0.99077964,False
+Eva Longoria Says 'Everything's Uncomfortable' in Pregnancy,FAKE,GossipCop,FAKE,REAL,0.023277989,0.976722,0.976722,False
+Justin Theroux Ditches Wedding Ring Amid Jennifer Aniston Divorce Drama,REAL,GossipCop,REAL,FAKE,0.9860663,0.013933693,0.9860663,False
+Liam Payne’s Solo Career Has Started With a One Direction Diss,FAKE,GossipCop,FAKE,REAL,0.07340285,0.9265971,0.9265971,False
+"Jessica Simpson’s Bikini Body Pics Lead To Bogus Depression, Weight Gain Claims",FAKE,GossipCop,FAKE,REAL,0.033648495,0.96635145,0.96635145,False
+Celine: A world-class prima Dion-na,FAKE,GossipCop,FAKE,REAL,0.013604304,0.9863957,0.9863957,False
+Ruby Rose Opens Up About Health Crisis — And Why We May Be Seeing Her In A Wheelchair,FAKE,GossipCop,FAKE,REAL,0.01127928,0.9887207,0.9887207,False
+Katie Holmes and Jamie Foxx Step Out for Dinner Together in NYC -- Pic!,REAL,GossipCop,REAL,FAKE,0.9590816,0.04091841,0.9590816,False
+Jennifer Aniston on ‘Friends’ Reunion: ‘Anything Is a Possibility’ (Video),REAL,GossipCop,REAL,FAKE,0.91110545,0.08889451,0.91110545,False
+"Kathy Griffin Releases Harvey Levin’s Phone Number, Claims Andy Cohen Asked Her To Do Cocaine",FAKE,GossipCop,FAKE,REAL,0.030062225,0.9699378,0.9699378,False
+Justin Bieber and Hailey Baldwin Fuel Romance Rumors by Making Out in N.Y.C.,REAL,GossipCop,REAL,FAKE,0.9803469,0.019653093,0.9803469,False
+Kim Kardashian naked,REAL,GossipCop,REAL,FAKE,0.97600365,0.023996387,0.97600365,False
+"Adam Levine Jokes Blake Shelton Has ""Three Balls""--and Gwen Stefani's Reaction Is Priceless",REAL,GossipCop,REAL,FAKE,0.9384049,0.06159509,0.9384049,False
+Lance Armstrong's defiant Twitter photo shows him relaxing with seven yellow jerseys,FAKE,PolitiFact,FAKE,REAL,0.02811356,0.9718864,0.9718864,False
+Kim Kardashian and Kanye West's baby son Saint 'will NOT appear on KUWTK',REAL,GossipCop,REAL,FAKE,0.96392095,0.03607903,0.96392095,False
+Can Drake stop trying to control women’s sexuality?,REAL,GossipCop,REAL,FAKE,0.9819618,0.018038172,0.9819618,False
+Kristen Bell - Lincoln Bell Shepard Is A Boys Name,FAKE,GossipCop,FAKE,REAL,0.01167939,0.9883206,0.9883206,False
+Behati Prinsloo gives Adam Levine a kiss at his star ceremony,FAKE,GossipCop,FAKE,REAL,0.014372112,0.9856279,0.9856279,False
+"Kourtney Kardashian's Ex Scott Disick 'Hated Younes,' Source Says: 'He's Happy Things Are Over'",REAL,GossipCop,REAL,FAKE,0.900121,0.09987905,0.900121,False
+Meryl Streep slams 'disgraceful' Harvey Weinstein over sexual abuse allegations,FAKE,GossipCop,FAKE,REAL,0.012765519,0.9872344,0.9872344,False
+"Kevin Hart, Eniko Parrish vacation together after cheating rumors",REAL,GossipCop,REAL,FAKE,0.9020668,0.09793318,0.9020668,False
+Alleged Taylor Swift stalker waited on roof of her Manhattan apartment building: prosecutors,REAL,GossipCop,REAL,FAKE,0.97247714,0.027522907,0.97247714,False
+Kathy Griffin claims neighbor called her ‘stupid b-tch’ as legal battle escalates,FAKE,GossipCop,FAKE,REAL,0.027627744,0.9723723,0.9723723,False
+Sandra Bullock and boyfriend Bryan Randall's relationship is 'really solid',REAL,GossipCop,REAL,FAKE,0.9315334,0.06846659,0.9315334,False
+"Royal rules: The dress, the bouquet and the royal wedding traditions Meghan Markle has to follow",FAKE,GossipCop,FAKE,REAL,0.09599805,0.9040019,0.9040019,False
+Sarah Jessica Parker with Andy Cohen & family for Chocolate Factory,FAKE,GossipCop,FAKE,REAL,0.028487286,0.9715127,0.9715127,False
+Cindy Crawford's daughter Kaia Gerber wears a wig after dining with Harry Styles,FAKE,GossipCop,FAKE,REAL,0.02738396,0.972616,0.972616,False
+The Enduring Appeal of the Fairy-Tale Wedding,FAKE,GossipCop,FAKE,REAL,0.018264294,0.98173577,0.98173577,False
+Mysterious Woman Possibly Dropped Off Beyoncé Baby Gifts at Los Angeles Hospital (UPDATE),REAL,GossipCop,REAL,FAKE,0.9888581,0.011141848,0.9888581,False
+Puppy Bowl 2018 Live Stream – Watch Online,FAKE,GossipCop,FAKE,REAL,0.020384671,0.9796154,0.9796154,False
+Why Did Selena Gomez and The Weeknd Break Up?,REAL,GossipCop,REAL,FAKE,0.93589276,0.064107224,0.93589276,False
+WE CALLED IT! Gloria Allred Accuser **ADMITS** She Tampered With Roy Moore's Yearbook 'Signature' (VIDEO),FAKE,PolitiFact,FAKE,REAL,0.027683498,0.9723165,0.9723165,False
+Caitlyn Jenner Says It's 'Tough' to Keep a Close Relationship With All Her Children: 'They've All Moved On',REAL,GossipCop,REAL,FAKE,0.9619578,0.038042124,0.9619578,False
+Trump's Tough Talk on Hedge-Fund Taxes Doesn't Match His Plan,REAL,PolitiFact,REAL,FAKE,0.97691184,0.02308813,0.97691184,False
+"NRA President Jim Porter Falsely Accused of Saying, “It’s Only A Matter Of Time Before We Can Own Colored People Again”",FAKE,PolitiFact,FAKE,REAL,0.08940829,0.91059166,0.91059166,False
+Katy Perry and Orlando Bloom Cozy Up for a Selfie at Colosseum in Rome,FAKE,GossipCop,FAKE,REAL,0.039685726,0.9603142,0.9603142,False
+Kim Kardashian Reveals Scott Disick Wants Another Baby With Kourtney,REAL,GossipCop,REAL,FAKE,0.9647128,0.03528724,0.9647128,False
+'Game of Thrones' Co-Stars Kit Harington and Rose Leslie Are Engaged,FAKE,GossipCop,FAKE,REAL,0.010474866,0.9895251,0.9895251,False
+Bruce Willis Advocates Restraint In This Exclusive 'Death Wish' Deleted Scene,FAKE,GossipCop,FAKE,REAL,0.028085956,0.9719141,0.9719141,False
+Watch Bachelor in Paradise TV Show,FAKE,GossipCop,FAKE,REAL,0.017536959,0.982463,0.982463,False
+"LeAnn Rimes and Eddie Cibrian Fell In Love On Set of ""Northern Lights,"" But At 40, What's Happened To His Career?",FAKE,GossipCop,FAKE,REAL,0.012420229,0.98757976,0.98757976,False
+Jennifer Aniston Rings in 49th Birthday🎂 With Courteney Cox & Gal Pals👭,REAL,GossipCop,REAL,FAKE,0.972392,0.027607957,0.972392,False
+Spice Girls,REAL,GossipCop,REAL,FAKE,0.9494723,0.05052771,0.9494723,False
+Nicole Kidman's Secret To A Successful Marriage Is Actually Quite Simple,REAL,GossipCop,REAL,FAKE,0.97290707,0.02709292,0.97290707,False
+NBA Finals: Why LeBron & The Cavaliers Will Win The Title,FAKE,GossipCop,FAKE,REAL,0.07606164,0.92393833,0.92393833,False
+"The internet has realised that both Jennifer Aniston and Brad Pitt are now single, GIFs have been tweeted",REAL,GossipCop,REAL,FAKE,0.9876945,0.012305521,0.9876945,False
+"Gayle King thinks Oprah is ""intrigued"" by idea of a presidential run",FAKE,GossipCop,FAKE,REAL,0.016474804,0.98352516,0.98352516,False
+"Cher says musical about her life didn’t want to make her gouge her eyes out. That’s good, right?",FAKE,GossipCop,FAKE,REAL,0.020064536,0.97993547,0.97993547,False
+PETA Statement on Robert Pattinson’s Refusal to Sexually Molest a Dog,REAL,GossipCop,REAL,FAKE,0.979753,0.020247044,0.979753,False
+Nina Dobrev Stunned in Pretty Pink Bridesmaid Dress at Julianne Hough's Wedding,FAKE,GossipCop,FAKE,REAL,0.02754585,0.97245413,0.97245413,False
+"Actress Jennifer Lawrence: Hurricanes are ""Mother Nature's Rage"" for Voting for Trump",REAL,GossipCop,REAL,FAKE,0.98597693,0.014023063,0.98597693,False
+"Prince Harry, Meghan Markle Honeymoon in Africa: Report",REAL,GossipCop,REAL,FAKE,0.98620355,0.013796435,0.98620355,False
+Amber Rose Asked Club Not To Play Songs By Her Exes,FAKE,GossipCop,FAKE,REAL,0.015609829,0.9843902,0.9843902,False
+La La Anthony discreet about Beyonce's Push Party on show,REAL,GossipCop,REAL,FAKE,0.90613556,0.09386444,0.90613556,False
+Al Franken Accused of Groping Radio Host Leeann Tweeden,FAKE,GossipCop,FAKE,REAL,0.05262523,0.9473748,0.9473748,False
+Andy Samberg Mocks Justin Bieber in 'Popstar' Trailer,FAKE,GossipCop,FAKE,REAL,0.03348184,0.9665181,0.9665181,False
+H1N1 vaccinations to be offered to Guantanamo Bay detainees,REAL,PolitiFact,REAL,FAKE,0.97969955,0.020300448,0.97969955,False
+The Promise of Carrie Fisher's Final 'Star Wars' Appearance,FAKE,GossipCop,FAKE,REAL,0.012672602,0.9873274,0.9873274,False
+Kate Hudson Calls Brad Pitt Dating Rumors the 'Craziest of All Time',REAL,GossipCop,REAL,FAKE,0.9831866,0.016813396,0.9831866,False
+Rosie Huntington-Whiteley Just Shared Very Rare And Adorable Pictures Of Her Little Family,FAKE,GossipCop,FAKE,REAL,0.043322723,0.9566772,0.9566772,False
+Jessica Simpson Net Worth,REAL,GossipCop,REAL,FAKE,0.9424445,0.05755556,0.9424445,False
+"Bankrupt Teresa Giudice's $90,000 Lexus SUV gift 'because she needs a car'",FAKE,GossipCop,FAKE,REAL,0.08506326,0.91493666,0.91493666,False
+Former Pres Of Iran Defends Serena Williams' Catsuit! ▼,FAKE,GossipCop,FAKE,REAL,0.012643944,0.98735607,0.98735607,False
+Tyler Henry Predicted Khloe Kardashian's Troubles with Tristan Thompson Months Ago,REAL,GossipCop,REAL,FAKE,0.9797484,0.020251598,0.9797484,False
+"Beyonce Gives Birth, Welcomes Twins With Jay Z",REAL,GossipCop,REAL,FAKE,0.9686254,0.031374574,0.9686254,False
+I Read It So You Don't Have To: Lynne Spears' memoir,FAKE,GossipCop,FAKE,REAL,0.015548618,0.9844514,0.9844514,False
+Anna Faris Reveals Her Top 2 Celeb Mom Crushes — & We Agree,FAKE,GossipCop,FAKE,REAL,0.018848203,0.98115176,0.98115176,False
+Angelina Jolie’s transformation through the years,REAL,GossipCop,REAL,FAKE,0.97265315,0.027346825,0.97265315,False
+All the Reasons Why Laura Dern Is Totally Killing It Right Now,REAL,GossipCop,REAL,FAKE,0.9442455,0.055754494,0.9442455,False
+Man Arrested for Trespassing at Rihanna’s Apartment Building,REAL,GossipCop,REAL,FAKE,0.9675579,0.032442056,0.9675579,False
+"See the adorable new family photo of William, Kate and kids from this year's Christmas card",FAKE,GossipCop,FAKE,REAL,0.04345253,0.9565475,0.9565475,False
+Vile Viall! ‘Bachelor’ Star Nick Gets Another Woman PREGNANT – It’s Not The Show’s Winner!,FAKE,GossipCop,FAKE,REAL,0.013515291,0.9864847,0.9864847,False
+Selena Gomez and Justin Bieber back at it with breakfast and church,REAL,GossipCop,REAL,FAKE,0.92792445,0.072075486,0.92792445,False
+Lamar Odom congratulates Khloe Kardashian on 'pregnancy',FAKE,GossipCop,FAKE,REAL,0.08754124,0.91245884,0.91245884,False
+Selena Gomez Accepting Anxiety & Depression as Lifelong Struggles Is a Comforting Insight,REAL,GossipCop,REAL,FAKE,0.9560285,0.043971553,0.9560285,False
+Sarah Jessica Parker defended by co-star over Kim Cattrall feud,FAKE,GossipCop,FAKE,REAL,0.08864964,0.9113503,0.9113503,False
+The Basketball Diaries (1995),FAKE,GossipCop,FAKE,REAL,0.06475684,0.9352431,0.9352431,False
+Kylie Jenner refusing to discuss Tyga on Life of Kylie,REAL,GossipCop,REAL,FAKE,0.98175496,0.018245043,0.98175496,False
+Angry Kim Kardashian accuses Caitlyn Jenner of discrediting Kris Jenner in her memoir: 'Grow up',REAL,GossipCop,REAL,FAKE,0.98135936,0.01864061,0.98135936,False
+"Rob Kardashian, Blac Chyna Have No Co-Parenting Issues Amid Child Support War",REAL,GossipCop,REAL,FAKE,0.9815403,0.018459639,0.9815403,False
+"Star Wars' Mark Hamill mocks his own death hoax: ""Truly a legend in his own mind""",FAKE,GossipCop,FAKE,REAL,0.017323898,0.98267615,0.98267615,False
+Maks Chmerkovskiy Skipped DWTS Due to a 'Chemistry Issue' With Partner Vanessa Lachey,FAKE,GossipCop,FAKE,REAL,0.03841952,0.9615805,0.9615805,False
+Lindsey Vonn,REAL,GossipCop,REAL,FAKE,0.9271479,0.07285215,0.9271479,False
+Is Kate Hudson Engaged? Actress Spotted with Ring on Her Wedding Finger While Riding Dirt Bike,REAL,GossipCop,REAL,FAKE,0.98356724,0.01643277,0.98356724,False
+Brad Pitt Calls Himself ‘William’ When Flirting: ‘Page Six’,REAL,GossipCop,REAL,FAKE,0.9853043,0.014695664,0.9853043,False
+Miley Cyrus Asks Her Dad to Be ‘The Voice’ Advisor,FAKE,GossipCop,FAKE,REAL,0.081177026,0.918823,0.918823,False
+Nicki Minaj Responds to Nas Dating Rumors,REAL,GossipCop,REAL,FAKE,0.98620063,0.013799375,0.98620063,False
+Breaking: Kate Spade Has Died at 55,REAL,GossipCop,REAL,FAKE,0.989592,0.010407961,0.989592,False
+Academy Book Reference,FAKE,GossipCop,FAKE,REAL,0.09420472,0.9057953,0.9057953,False
+Vanity Fair Responds to Angelina Jolie’s Comments Related to Its September Cover Story,REAL,GossipCop,REAL,FAKE,0.9789988,0.021001214,0.9789988,False
+Did Kris Jenner Drop a Big Hint About Khloe Kardashian and Kylie Jenner's Rumored Pregnancies?,REAL,GossipCop,REAL,FAKE,0.98622245,0.013777595,0.98622245,False
+Charlize Theron Says She Is ‘Dating’ ABC’s ‘The Bachelor’,FAKE,GossipCop,FAKE,REAL,0.03374773,0.96625227,0.96625227,False
+Kylie Jenner Rents Out Six Flags for Travis Scott’s Birthday,REAL,GossipCop,REAL,FAKE,0.97780776,0.022192257,0.97780776,False
+Jennifer Aniston 'stopped visiting Justin Theroux's home',REAL,GossipCop,REAL,FAKE,0.9847082,0.015291817,0.9847082,False
+Prince Harry's Bachelor Party: Everything You Need to Know,FAKE,GossipCop,FAKE,REAL,0.03422792,0.96577203,0.96577203,False
+Bryce Dallas Howard Earning $2M Less Than Chris Pratt For 'Jurassic World' Is No Scandal,FAKE,GossipCop,FAKE,REAL,0.026012264,0.97398776,0.97398776,False
+VideosTube,FAKE,GossipCop,FAKE,REAL,0.04957225,0.9504277,0.9504277,False
+Royal wedding guest sells gift bag for nearly $30K on eBay,FAKE,GossipCop,FAKE,REAL,0.017060151,0.98293984,0.98293984,False
+15 Stars Who Are Completely Estranged From Their Famous Parents,FAKE,GossipCop,FAKE,REAL,0.021094365,0.97890556,0.97890556,False
+Halle Berry & Boyfriend Alex Da Kid Break Up - theJasmineBRAND,FAKE,GossipCop,FAKE,REAL,0.06903931,0.93096066,0.93096066,False
+Queen Elizabeth II Meeting Prince Louis For the First Time,FAKE,GossipCop,FAKE,REAL,0.039483152,0.96051687,0.96051687,False
+Mariah Carey on New Year's Eve performance: 'They foiled me',FAKE,GossipCop,FAKE,REAL,0.09877124,0.9012288,0.9012288,False
+Jennifer Garner Turns 46! How She's Enjoying Her Life After Ben Affleck Split,REAL,GossipCop,REAL,FAKE,0.9499794,0.05002054,0.9499794,False
+‘The View’ Blasts Megyn Kelly for Jane Fonda Comments,REAL,GossipCop,REAL,FAKE,0.95769864,0.042301346,0.95769864,False
+"For 11 minutes, Trump’s Twitter account disappeared. Here’s what happened.",REAL,GossipCop,REAL,FAKE,0.95425904,0.04574095,0.95425904,False
+'Funny People's' Leslie Mann's Top 5 Romantic Movies,FAKE,GossipCop,FAKE,REAL,0.0188571,0.9811429,0.9811429,False
+Amal Clooney changed dresses during the Met Gala in the museum gift shop,FAKE,GossipCop,FAKE,REAL,0.015458058,0.9845419,0.9845419,False
+Kanye West Thought Kim Kardashian Would Divorce Him Because of His ‘Slavery Was a Choice’ Comments: Report,REAL,GossipCop,REAL,FAKE,0.98848766,0.011512317,0.98848766,False
+Jessica Simpson Stumbles Out of Hubby's Birthday Dinner,FAKE,GossipCop,FAKE,REAL,0.031606186,0.96839386,0.96839386,False
+Blac Chyna Shows Post-Pregnancy Figure In Nude Jumpsuit As She Takes King Cairo To See Santa,FAKE,GossipCop,FAKE,REAL,0.01045478,0.98954517,0.98954517,False
+Have Adam Sandler & Drew Barrymore Ever Dated? It's a Valid Question! — VIDEO,REAL,GossipCop,REAL,FAKE,0.9786927,0.021307264,0.9786927,False
+Kourtney Kardashian,REAL,GossipCop,REAL,FAKE,0.94206506,0.057934955,0.94206506,False
+"Latest World News, Videos & Photos -ABC News - ABC News",REAL,PolitiFact,REAL,FAKE,0.956819,0.043181002,0.956819,False
+‘The Arrangement’ is quite clear: It’s a drama based on Tom Cruise and Katie Holmes,REAL,GossipCop,REAL,FAKE,0.9498855,0.050114483,0.9498855,False
+Blake Shelton’s Ex Was Obsessed With Gwen Stefani,REAL,GossipCop,REAL,FAKE,0.9688899,0.031110132,0.9688899,False
+Sage Steele slammed for Instagram post about protests at airport,FAKE,GossipCop,FAKE,REAL,0.042350166,0.95764977,0.95764977,False
+Justin Bieber & Baskin Champion Hit SoulCycle Looking Cozy As Rumors Swirl He’s Over Selena,REAL,GossipCop,REAL,FAKE,0.98886824,0.01113174,0.98886824,False
+Bryan Abasolo and Rachel Lindsay Plan to Marry This Year,REAL,GossipCop,REAL,FAKE,0.9216292,0.078370795,0.9216292,False
+Fact-Checking Lifetime's Harry & Meghan: A Royal Romance,REAL,GossipCop,REAL,FAKE,0.9408121,0.05918787,0.9408121,False
+Jay-Z's '4:44 Tour' Proves The GOAT Is Still The Greatest,FAKE,GossipCop,FAKE,REAL,0.0192134,0.9807866,0.9807866,False
+Ed Sheeran admits he was able to bed hot women because of Taylor Swift,FAKE,GossipCop,FAKE,REAL,0.029121839,0.9708782,0.9708782,False
+"Khloé, Tristan Are in 'Best Place They've Been Since Scandal': Source",FAKE,GossipCop,FAKE,REAL,0.023747362,0.9762526,0.9762526,False
+Michael Phelps Returning to Swimming? The Best Celebrity April's Fool Day Jokes,FAKE,GossipCop,FAKE,REAL,0.08525203,0.9147479,0.9147479,False
+Amal Clooney displays her post-baby body in tight tank top,FAKE,GossipCop,FAKE,REAL,0.04063137,0.95936865,0.95936865,False
+Cate Blanchett & Andrew Upton are fine… after he got friendly with a 27-year-old,FAKE,GossipCop,FAKE,REAL,0.050452113,0.9495479,0.9495479,False
+Khloe Kardashian might have dropped a clue she was pregnant months ago,REAL,GossipCop,REAL,FAKE,0.95956504,0.040434957,0.95956504,False
+"Unlike Khloe, Kim Kardashian is 'proud' they showed Caitlyn Jenner's transition on TV",REAL,GossipCop,REAL,FAKE,0.97382075,0.026179228,0.97382075,False
+What’s Going on With Brad Pitt and Angelina Jolie’s Divorce?,REAL,GossipCop,REAL,FAKE,0.98479015,0.015209818,0.98479015,False
+Taylor Swift Wins Countersuit Against DJ David Mueller In Groping Trial,FAKE,GossipCop,FAKE,REAL,0.05002601,0.94997406,0.94997406,False
+Search Warrants Reveal Prince Had Mislabeled Pills All Over Paisley Park,REAL,GossipCop,REAL,FAKE,0.92475826,0.075241685,0.92475826,False
+"Brad Pitt and Angelina Jolie Still ''at Odds'' Over Custody Agreement, Insider Says",REAL,GossipCop,REAL,FAKE,0.98683214,0.0131678665,0.98683214,False
+Kendall Jenner Returns for Day 24 of Family Christmas Card — But Still No Pregnant Kylie Jenner,REAL,GossipCop,REAL,FAKE,0.9799121,0.02008789,0.9799121,False
+Kris Jenner Admits to Feeling Like Caitlyn’s &amp;quot;Scapegoat&amp;quot; Amidst Memoir Drama,REAL,GossipCop,REAL,FAKE,0.98337966,0.016620332,0.98337966,False
+Fans Are at a Loss for Words Over Priscilla Presley's Youthful Appearance,FAKE,GossipCop,FAKE,REAL,0.04276389,0.95723605,0.95723605,False
+"Maluma, Selena Gomez Duet? Colombian Star Gives Update On Collab",REAL,GossipCop,REAL,FAKE,0.96319646,0.036803495,0.96319646,False
+James Corden Apologizes for Harvey Weinstein Jokes at amfAR Gala: ''I Am Truly Sorry'',FAKE,GossipCop,FAKE,REAL,0.011738094,0.9882619,0.9882619,False
+Mariah Carey Accidentally Stole Meryl Streep’s Golden Globes Seat,REAL,GossipCop,REAL,FAKE,0.94735587,0.052644145,0.94735587,False
+Have Britney Spears and Christina Aguilera Finally Ended Their Feud?,REAL,GossipCop,REAL,FAKE,0.9859875,0.014012538,0.9859875,False
+Jennifer Lopez & Alex Rodriguez Enjoy ‘Family Night’ With Kids At Lakers Game,REAL,GossipCop,REAL,FAKE,0.9745557,0.02544433,0.9745557,False
+Beyoncé and JAY-Z Had a Drama-Filled Delivery During the Birth of Their Twins! (EXCLUSIVE),REAL,GossipCop,REAL,FAKE,0.9914859,0.008514162,0.9914859,False
+Did Kanye West Have Any Influence On Kim Kardashian’s New Makeup Line? She What She Has To Say About It!,REAL,GossipCop,REAL,FAKE,0.9757211,0.024278877,0.9757211,False
+Armie Hammer calls out double standard between Casey Affleck and Nate Parker,REAL,GossipCop,REAL,FAKE,0.9723565,0.027643468,0.9723565,False
+Paris Jackson Flakes Out On Dying Mom To Party With Pals In Hippie Hideaway,FAKE,GossipCop,FAKE,REAL,0.04165498,0.95834506,0.95834506,False
+Reese Witherspoon and Ava could be twins as they get lunch,REAL,GossipCop,REAL,FAKE,0.9660479,0.03395211,0.9660479,False
+"Man Attempts Suicide, New York Post Makes Matt Lauer Joke",FAKE,GossipCop,FAKE,REAL,0.08502219,0.9149778,0.9149778,False
+How Kate Middleton’s First Appearance With Royal Baby No. 3 Compares to George and Charlotte’s Debuts,FAKE,GossipCop,FAKE,REAL,0.016502943,0.983497,0.983497,False
+"Kristen Stewart and her GF crashed a wedding, but the bride had no idea who they were",REAL,GossipCop,REAL,FAKE,0.9793243,0.020675687,0.9793243,False
+Kylie Jenner Says The Hardest Part Of Dating Is Hearing Unnecessary Negativity From Haters Online,REAL,GossipCop,REAL,FAKE,0.9345286,0.06547144,0.9345286,False
+EXCLUSIVE: Miranda Lambert's Best Friend Ashley Monroe Gives Blake Shelton and Gwen Stefani Seal of Approval,REAL,GossipCop,REAL,FAKE,0.9837964,0.016203566,0.9837964,False
+Jessica Alba and Cash Warren Welcome Son Hayes Alba,FAKE,GossipCop,FAKE,REAL,0.015202001,0.984798,0.984798,False
+Ghosts of the past: 5 haunted royal residences,FAKE,GossipCop,FAKE,REAL,0.016537854,0.9834622,0.9834622,False
+Fifty Shades Freed: How Jamie Dornan and Dakota Johnson REALLY feel about each-other,FAKE,GossipCop,FAKE,REAL,0.024566162,0.9754338,0.9754338,False
+Sofia Richie and Scott Disick go on date night... after 'tense' meeting with Kourtney Kardashian,REAL,GossipCop,REAL,FAKE,0.96075815,0.039241914,0.96075815,False
+"Kourtney Kardashian's Ex Younes Bendjima 'Was Always Supposed to Be a Rebound,' Says Source",REAL,GossipCop,REAL,FAKE,0.96187127,0.03812881,0.96187127,False
+"Of course, the Oscars had plenty of political moments",FAKE,GossipCop,FAKE,REAL,0.05906105,0.94093895,0.94093895,False
+Behold: Kylie Jenner's Secret to Perfectly Shaped Brows,REAL,GossipCop,REAL,FAKE,0.9208282,0.079171725,0.9208282,False
+Tom Brady or Gisele Bundchen?,REAL,GossipCop,REAL,FAKE,0.9553849,0.044615146,0.9553849,False
+Julia Roberts is the latest Hollywood heavyweight to move to the small screen,FAKE,GossipCop,FAKE,REAL,0.023763323,0.97623664,0.97623664,False
+Gigi Hadid and Zayn Malik Split: Look Back at Their Relationship,REAL,GossipCop,REAL,FAKE,0.9597837,0.040216304,0.9597837,False
+Rihanna Turns 30: Inside Her Private Romance With Hassan Jameel,REAL,GossipCop,REAL,FAKE,0.9829895,0.017010583,0.9829895,False
+Kendall Jenner Is Getting (Back) Into the Beauty Business,REAL,GossipCop,REAL,FAKE,0.9755137,0.024486307,0.9755137,False
+Kate Upton Models Lingerie Every Night For Justin Verlander To Inspire Him In World Series,FAKE,GossipCop,FAKE,REAL,0.013606275,0.98639375,0.98639375,False
+10 Things Kylie Jenner Did to Get the Body She Has Now,REAL,GossipCop,REAL,FAKE,0.9408338,0.05916617,0.9408338,False
+Celebrities Continue to Confess All to Howard Stern,REAL,GossipCop,REAL,FAKE,0.9765786,0.023421371,0.9765786,False
+Heather Heyer’s mom reveals powerful takeaway from Charlottesville tragedy,FAKE,GossipCop,FAKE,REAL,0.031166473,0.9688335,0.9688335,False
+Joaquin Phoenix and Rooney Mara 'found love' while shooting biblical epic,FAKE,GossipCop,FAKE,REAL,0.023963809,0.97603613,0.97603613,False
+Cheryl Cole Slams ‘Nasty’ Rumors About Liam Payne Split,REAL,GossipCop,REAL,FAKE,0.9513175,0.04868258,0.9513175,False
+Christina Aguilera Engaged to Boyfriend Matt Rutler!,FAKE,GossipCop,FAKE,REAL,0.03482389,0.9651761,0.9651761,False
+Tickets to Taylor's Reputation Tour Are Not Selling Swiftly,FAKE,GossipCop,FAKE,REAL,0.03678499,0.96321505,0.96321505,False
+Justin Bieber Wants to Be With Selena Gomez But Is Hanging With Baskin Champion,REAL,GossipCop,REAL,FAKE,0.98644304,0.013556958,0.98644304,False
+Marc Anthony Net Worth,FAKE,GossipCop,FAKE,REAL,0.03726561,0.9627344,0.9627344,False
+Brian Austin Green wants another baby with Megan Fox,REAL,GossipCop,REAL,FAKE,0.9474584,0.05254156,0.9474584,False
+Olivia Munn Dishes on Her Private Life With Aaron Rodgers,FAKE,GossipCop,FAKE,REAL,0.021556258,0.97844374,0.97844374,False
+Blake Shelton reads mean tweets about his Sexiest Man Alive 2017 title,REAL,GossipCop,REAL,FAKE,0.9272875,0.07271252,0.9272875,False
+"If Democrats Lose, Blame These Guys",REAL,PolitiFact,REAL,FAKE,0.9758077,0.024192262,0.9758077,False
+Cara Delevingne Shaves Head for New Movie Role,REAL,GossipCop,REAL,FAKE,0.94739825,0.05260171,0.94739825,False
+Laguna Beach Antifa 22m David Hogg Didn't Attend Parkland High School I Went to School With Him at Redondo Shores High School in California and He Graduated in 2015 Here He Is in Our Yearbook From 201,FAKE,PolitiFact,FAKE,REAL,0.017477224,0.9825227,0.9825227,False
+Wendy Williams Slams Kim Kardashian’s “Desperate” NSFW Photos,REAL,GossipCop,REAL,FAKE,0.93300027,0.06699973,0.93300027,False
+The 1 Surprising Reason John Oliver Wouldn’t Blame Meghan Markle for Calling Off the Royal Wedding,REAL,GossipCop,REAL,FAKE,0.9115182,0.08848182,0.9115182,False
+List of Kylie Jenner Dating History with Photos,REAL,GossipCop,REAL,FAKE,0.970966,0.029034073,0.970966,False
+"5 Reasons to Boycott Khloe Kardashian’s New Show, ‘Revenge Body’",REAL,GossipCop,REAL,FAKE,0.9780049,0.021995164,0.9780049,False
+Dave Chappelle: Donald Trump Is a ‘Bad DJ at a Good Party’,REAL,GossipCop,REAL,FAKE,0.9841426,0.015857367,0.9841426,False
+Minnie Driver: men like Matt Damon 'cannot understand what abuse is like',REAL,GossipCop,REAL,FAKE,0.96262825,0.03737173,0.96262825,False
+Kourtney Kardashian Slams Scott Disick for Being 'Photographed with a Different Hooker Every Day',REAL,GossipCop,REAL,FAKE,0.96345806,0.03654189,0.96345806,False
+Selena Gomez's mom admits to tension with her over Justin Bieber,REAL,GossipCop,REAL,FAKE,0.93118984,0.06881014,0.93118984,False
+Why Selena Gomez Walked Out On Justin Bieber During Their Date Night,REAL,GossipCop,REAL,FAKE,0.97178864,0.028211378,0.97178864,False
+"“Outlander” Stars Sam Heughan, ‎Caitriona Balfe Tease Season 3 Reunion On “Gma”",FAKE,GossipCop,FAKE,REAL,0.011664076,0.9883359,0.9883359,False
+"Trump asking Congress, not Mexico, to pay for border wall",REAL,PolitiFact,REAL,FAKE,0.98699605,0.013003881,0.98699605,False
+Kim Kardashian West Has a Surprising Opinion on Scott Disick's Love Life,REAL,GossipCop,REAL,FAKE,0.9512456,0.048754413,0.9512456,False
+Actor Terry Crews: I was sexually assaulted by Hollywood executive,FAKE,GossipCop,FAKE,REAL,0.047163527,0.95283645,0.95283645,False
+Chris Nolan explains why he kept actor’s casting a secret,FAKE,GossipCop,FAKE,REAL,0.064012915,0.93598706,0.93598706,False
+Dealing with Disappointing Relationships: Change Your Expectations,FAKE,GossipCop,FAKE,REAL,0.041761972,0.958238,0.958238,False
+Mehgan James: 'I did not fake' Rob Kardashian romance,REAL,GossipCop,REAL,FAKE,0.9703389,0.029661123,0.9703389,False
+Janet Jackson Called Police on Ex Wissam Al Mana to Check Welfare of Their Baby Son,FAKE,GossipCop,FAKE,REAL,0.08073185,0.9192682,0.9192682,False
+Jason Aldean Gig Canceled After He Sells Out To Liberals On SNL,FAKE,PolitiFact,FAKE,REAL,0.03464208,0.9653579,0.9653579,False
+Lindsay Lohan to make U.S. TV comeback in MTV reality series,FAKE,GossipCop,FAKE,REAL,0.03191949,0.96808046,0.96808046,False
+Demi Lovato’s Sexuality: 5 Fast Facts You Need to Know,FAKE,GossipCop,FAKE,REAL,0.028777475,0.9712225,0.9712225,False
+Zayn Malik shared the gas happy birthday video he received from Ryan Reynolds,FAKE,GossipCop,FAKE,REAL,0.020840364,0.9791596,0.9791596,False
+Mariah Carey: My Battle with Bipolar Disorder,REAL,GossipCop,REAL,FAKE,0.94205046,0.0579495,0.94205046,False
+Families Facing Tax Increases Under Trump's Tax Plan,REAL,PolitiFact,REAL,FAKE,0.95339066,0.046609297,0.95339066,False
+Did King Robert Just Sabotage London With a Sinister Blackout on The Royals?!,REAL,GossipCop,REAL,FAKE,0.97044855,0.029551445,0.97044855,False
+Kim Kardashian Cuts Her Hair Shorter – Is She Channeling Kylie Jenner?,REAL,GossipCop,REAL,FAKE,0.956546,0.043453984,0.956546,False
+Blake Shelton is People magazine’s “Sexiest Man” of 2017. The internet isn’t having it.,REAL,GossipCop,REAL,FAKE,0.9671087,0.032891348,0.9671087,False
+"Kourtney Kardashian, Scott Disick Not Getting Back Together After Younes Split",REAL,GossipCop,REAL,FAKE,0.98718864,0.012811387,0.98718864,False
+Oscars Red Carpet Live Stream 2018 – Watch Academy Awards PreShow Online,FAKE,GossipCop,FAKE,REAL,0.04221396,0.957786,0.957786,False
+Jared Leto not ready to be a dad,REAL,GossipCop,REAL,FAKE,0.9709712,0.029028706,0.9709712,False
+The Internet Isn't Too Happy With Vanity Fair's Cover Story About Margot Robbie,FAKE,GossipCop,FAKE,REAL,0.06558351,0.9344165,0.9344165,False
+Millie Bobby Brown leaves Twitter,REAL,GossipCop,REAL,FAKE,0.9012473,0.09875268,0.9012473,False
+20 Awesome Instagram Themes (and How to Get Them),FAKE,GossipCop,FAKE,REAL,0.015548831,0.9844512,0.9844512,False
+Melissa Joan Hart slammed for complaining that Hurricane Maria ruined her vacation plans,REAL,GossipCop,REAL,FAKE,0.9802726,0.019727446,0.9802726,False
+Khloe Kardashian's Reported Response To Tristan Thompson Cheating Reports Is Heartbreaking,REAL,GossipCop,REAL,FAKE,0.9823691,0.01763094,0.9823691,False
+"Jennifer Lopez & Alex Rodriguez Aren't Getting Married Anytime Soon, As She Once Again Made Clear — VIDEO",REAL,GossipCop,REAL,FAKE,0.95937765,0.04062233,0.95937765,False
+Losing Ground Foreclosures in the Subprime Market and Their Cost to Homeowners,REAL,PolitiFact,REAL,FAKE,0.9391767,0.06082334,0.9391767,False
+Everything you need to know: Trump’s 2018 State of the Union address,REAL,GossipCop,REAL,FAKE,0.95128864,0.048711363,0.95128864,False
+"Taylor Swift Is Not Purposely Releasing Reputation on the Death Anniversary of Kanye West's Mom, Says Label",REAL,GossipCop,REAL,FAKE,0.97400665,0.025993288,0.97400665,False
+Brad Pitt's depressing weatherman returns to The Jim Jefferies Show,REAL,GossipCop,REAL,FAKE,0.973572,0.026427941,0.973572,False
+Burt Ward and other celebrities pay tribute to Batman star Adam West,FAKE,GossipCop,FAKE,REAL,0.05004013,0.9499598,0.9499598,False
+Jennifer Lopez says she and boyfriend Alex Rodriguez 'butt heads' but fuels engagement speculation,REAL,GossipCop,REAL,FAKE,0.96295285,0.037047137,0.96295285,False
+Katy Perry Likens Privacy of Personal Life to ‘Walking Tightrope’,REAL,GossipCop,REAL,FAKE,0.97362614,0.026373904,0.97362614,False
+Angelina Jolie Opens Up to PEOPLE About Her 'Difficult' Year: 'I Am a Little Bit Stronger',REAL,GossipCop,REAL,FAKE,0.9074609,0.0925391,0.9074609,False
+"Venus Williams vs. Garbine Muguruza, Wimbledon 2017: Time, TV schedule and live stream for women's final",FAKE,GossipCop,FAKE,REAL,0.083787285,0.9162127,0.9162127,False
+Hollywood Flocks to Wyoming for Kanye West’s Secret Album Listening Party,REAL,GossipCop,REAL,FAKE,0.97587216,0.024127817,0.97587216,False
+Met Gala 2018: Madonna snacks while getting glammed up,FAKE,GossipCop,FAKE,REAL,0.016240973,0.98375905,0.98375905,False
+Amber Heard Talks for First Time About Marriage to Johnny Depp,FAKE,GossipCop,FAKE,REAL,0.078713514,0.92128646,0.92128646,False
+Janet Jackson’s family is still mad at Justin Timberlake,FAKE,GossipCop,FAKE,REAL,0.023668826,0.9763312,0.9763312,False
+Report: Khloé Kardashian Is Ready To Marry Tristan Thompson And Has A Crazy Plan To Keep Him Away From Side Chicks,REAL,GossipCop,REAL,FAKE,0.98835653,0.011643504,0.98835653,False
+Victoria Beckham Debunks Divorce Rumors With Father's Day Greetings for David Beckham,REAL,GossipCop,REAL,FAKE,0.9868037,0.013196306,0.9868037,False
+Lindsey was fired. RIP Fleetwood Mac.,REAL,GossipCop,REAL,FAKE,0.967755,0.03224499,0.967755,False
+"Kanye West Auditions for American Idol in San Francisco, Brings Kim Kardashian: See Photos!",FAKE,GossipCop,FAKE,REAL,0.08973883,0.91026115,0.91026115,False
+Did Eiza Gonzalez accidentally show boyfriend Josh Duhamel getting undressed on Instagram?,REAL,GossipCop,REAL,FAKE,0.97194,0.028059991,0.97194,False
+Elizabeth Banks Net Worth,FAKE,GossipCop,FAKE,REAL,0.08532694,0.9146731,0.9146731,False
+Celebrity Breakups: 7 Classic Split Signs,REAL,GossipCop,REAL,FAKE,0.90342903,0.096570894,0.90342903,False
+Khloe Kardashian fears she can't get pregnant after fertility doctor delivers bad news,REAL,GossipCop,REAL,FAKE,0.98175174,0.018248254,0.98175174,False
+Kim Kardashian Confused By Steve Harvey Dig That She 'Didn't Know Nothing',REAL,GossipCop,REAL,FAKE,0.96984607,0.030153917,0.96984607,False
+Keaton Jones: Backlash Has Brought More 'Bullies Out',REAL,GossipCop,REAL,FAKE,0.94824815,0.051751833,0.94824815,False
+Did Bernie Sanders vote against background checks and waiting periods for gun purchases?,REAL,PolitiFact,REAL,FAKE,0.9516573,0.04834273,0.9516573,False
+'The Voice' Coaches Make More Money in One Season Than We'll Probably See in Our Whole Lives,FAKE,GossipCop,FAKE,REAL,0.01697463,0.98302543,0.98302543,False
+Orlando Bloom Biography,FAKE,GossipCop,FAKE,REAL,0.021841256,0.9781587,0.9781587,False
+Kendall Jenner and A$AP Rocky Brought Their Romance to Coachella,REAL,GossipCop,REAL,FAKE,0.9395469,0.060453102,0.9395469,False
+Meghan Markle Finally Meets Queen Elizabeth,FAKE,GossipCop,FAKE,REAL,0.06468147,0.9353185,0.9353185,False
+‘Bachelor’ Chris Soules arrested after deadly crash that killed Iowa farmer,FAKE,GossipCop,FAKE,REAL,0.01878352,0.9812165,0.9812165,False
+Here’s Everything We Know About All Of Kanye West’s Upcoming Albums,REAL,GossipCop,REAL,FAKE,0.93517846,0.06482155,0.93517846,False
+From Jennifer Lopez and Drake to Kourtney Kardashian and Scott Disick: Which Celebs Are Winning the…,REAL,GossipCop,REAL,FAKE,0.9711288,0.028871136,0.9711288,False
+Bella Hadid Claps Back at Troll Who Told Her and Kendall Jenner to Buy a New Personality,REAL,GossipCop,REAL,FAKE,0.96305627,0.036943793,0.96305627,False
+Ocean’s Eight makers hire therapist to prevent fights among actors on sets,FAKE,GossipCop,FAKE,REAL,0.016258942,0.98374104,0.98374104,False
+Kim Kardashian breaks her silence over surrogacy amid claims she’s chosen ‘married college graduate’ to carry her third child,REAL,GossipCop,REAL,FAKE,0.9422421,0.057757884,0.9422421,False
+"Maddox's shock words to mum Ange: ""I want to live with Brad""",FAKE,GossipCop,FAKE,REAL,0.08559253,0.9144075,0.9144075,False
+Royal Christmas Message,FAKE,GossipCop,FAKE,REAL,0.044084035,0.955916,0.955916,False
+trueamericans.me -&nbspThis website is for sale! -&nbsptrueamericans Resources and Information.,FAKE,PolitiFact,FAKE,REAL,0.05362742,0.9463726,0.9463726,False
+9 Jennifer Lopez look-alikes that have us seeing double,REAL,GossipCop,REAL,FAKE,0.98723906,0.012760942,0.98723906,False
+"Bella Hadid and The Weeknd Seen Kissing at Coachella, Secretly Dating Report",REAL,GossipCop,REAL,FAKE,0.95541275,0.04458729,0.95541275,False
+Carlotta (The Phantom of the Opera),FAKE,GossipCop,FAKE,REAL,0.0433447,0.9566553,0.9566553,False
+Strange things about Ariel Winter's relationship,REAL,GossipCop,REAL,FAKE,0.9320864,0.067913614,0.9320864,False
+Robert Pattinson 'splits' with fiancée FKA Twigs as they 'no longer worked as a couple',REAL,GossipCop,REAL,FAKE,0.982337,0.017663011,0.982337,False
+Brad Pitt Is ‘Just Friends’ With MIT Professor Neri Oxman: See Everything About Her,REAL,GossipCop,REAL,FAKE,0.9847046,0.015295428,0.9847046,False
+Johnny Depp Loses Bid To Delay $25M Fraud Trial On Heels Of Train Wreck Rolling Stone Profile,FAKE,GossipCop,FAKE,REAL,0.075939514,0.92406046,0.92406046,False
+"Adidas Stands by Kanye West, Despite Slavery Comments",REAL,GossipCop,REAL,FAKE,0.92598003,0.07401997,0.92598003,False
+Kim Kardashian Is Getting Mom-Shamed Again for Straightening North West’s Hair,FAKE,GossipCop,FAKE,REAL,0.084848896,0.91515106,0.91515106,False
+George Clooney News and Updates on Movies and Wife Amal,REAL,GossipCop,REAL,FAKE,0.9339073,0.06609279,0.9339073,False
+Ryan Phillippe Slams Reports He’s Dating Katy Perry,REAL,GossipCop,REAL,FAKE,0.98365295,0.016347034,0.98365295,False
+Pregnant Khloe Kardashian shows off growing baby bump as she works out with sister Kourtney,REAL,GossipCop,REAL,FAKE,0.960968,0.03903199,0.960968,False
+Brad Pitt and Angelina Jolie’s divorce is on hold,REAL,GossipCop,REAL,FAKE,0.9870978,0.012902218,0.9870978,False
+Obama Promises Abortion in Public Plan,REAL,PolitiFact,REAL,FAKE,0.982951,0.01704901,0.982951,False
+Brad Pitt and Angelina Jolie: Could they go to trial over the kids?,REAL,GossipCop,REAL,FAKE,0.9878655,0.01213452,0.9878655,False
+Celebrities Who Should Write a Tell All or Memoir,REAL,GossipCop,REAL,FAKE,0.9801252,0.0198748,0.9801252,False
+Property Brothers' Drew Scott Is Engaged to Linda Phan,FAKE,GossipCop,FAKE,REAL,0.019792698,0.98020726,0.98020726,False
+Kim K.: J. Law Ended Up ‘Fully Butt Naked’ In Kris Jenner’s Closet,REAL,GossipCop,REAL,FAKE,0.91532046,0.08467958,0.91532046,False
+Kendra Wilkinson Admits She's Open to Having a Third Child with Husband Hank Baskett,FAKE,GossipCop,FAKE,REAL,0.012226501,0.9877735,0.9877735,False
+Grammys 2018: Live Stream the Red Carpet,FAKE,GossipCop,FAKE,REAL,0.064296015,0.935704,0.935704,False
+Faith Hill’s Hell: Throat Cancer Horror Resurfaces — As Husband Tim McGraw Collapses,FAKE,GossipCop,FAKE,REAL,0.018647958,0.98135203,0.98135203,False
+"Inside the Snapchat bloodbath: 60 minutes of terror which left 17 dead, bodies in classrooms and kids 'full of blood'",FAKE,PolitiFact,FAKE,REAL,0.02726736,0.97273266,0.97273266,False
+Chrissy Teigen Opens Up for the First Time About Her Postpartum Depression,FAKE,GossipCop,FAKE,REAL,0.018541783,0.98145825,0.98145825,False
+"Jay-Z Opens Up About Beyonce, Trump, Kanye West in David Letterman Interview (Watch)",REAL,GossipCop,REAL,FAKE,0.95357054,0.04642947,0.95357054,False
+A Look Back at Chris Cornell and Brad Pitt's Friendship Through the Years,REAL,GossipCop,REAL,FAKE,0.96249974,0.037500188,0.96249974,False
+Dina Lohan Drops More Details on Lindsay’s Upcoming Reality Show,FAKE,GossipCop,FAKE,REAL,0.08829624,0.91170377,0.91170377,False
+Sarah Silverman and Michael Sheen Broke Up Because of Trump and Brexit,REAL,GossipCop,REAL,FAKE,0.95955396,0.040446043,0.95955396,False
+"Kim Kardashian & Kanye West Enjoy A Date Night Before Baby No. 3’s Arrival, Slamming Breakup Rumors",REAL,GossipCop,REAL,FAKE,0.98804086,0.011959115,0.98804086,False
+Locations in London,FAKE,GossipCop,FAKE,REAL,0.029776828,0.9702232,0.9702232,False
+"Jennifer Lopez, Alex Rodriguez Paris Getaway Cost $350,000: See Break Down Of Expenses",REAL,GossipCop,REAL,FAKE,0.94866586,0.051334187,0.94866586,False
+14 Celebrity Mother's Day Instagram Posts That Will Give You SERIOUS FEELS.,FAKE,GossipCop,FAKE,REAL,0.023361398,0.9766386,0.9766386,False

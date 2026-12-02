@@ -1,0 +1,74 @@
+{
+    "GossipCop_to_PolitiFact": {
+        "Logistic Regression": {
+            "accuracy": 0.6075819672131147,
+            "precision_real": 0.6098191214470284,
+            "recall_real": 0.8535262206148282,
+            "macro_f1": 0.5492895252449133,
+            "roc_auc": 0.5749276458945191,
+            "confusion_matrix": [
+                [
+                    121,
+                    302
+                ],
+                [
+                    81,
+                    472
+                ]
+            ]
+        },
+        "Linear SVM": {
+            "accuracy": 0.5860655737704918,
+            "precision_real": 0.6047819971870605,
+            "recall_real": 0.7775768535262206,
+            "macro_f1": 0.5465852222549308,
+            "roc_auc": 0.5774498864991727,
+            "confusion_matrix": [
+                [
+                    142,
+                    281
+                ],
+                [
+                    123,
+                    430
+                ]
+            ]
+        }
+    },
+    "PolitiFact_to_GossipCop": {
+        "Logistic Regression": {
+            "accuracy": 0.48308991217429276,
+            "precision_real": 0.7568370986920333,
+            "recall_real": 0.4822883121803372,
+            "macro_f1": 0.4461859136705165,
+            "roc_auc": 0.47903679093294366,
+            "confusion_matrix": [
+                [
+                    2318,
+                    2454
+                ],
+                [
+                    8199,
+                    7638
+                ]
+            ]
+        },
+        "Linear SVM": {
+            "accuracy": 0.49352224756174484,
+            "precision_real": 0.7559981033665244,
+            "recall_real": 0.5033781650565132,
+            "macro_f1": 0.4503962704948935,
+            "roc_auc": 0.47600874552843214,
+            "confusion_matrix": [
+                [
+                    2199,
+                    2573
+                ],
+                [
+                    7865,
+                    7972
+                ]
+            ]
+        }
+    }
+}

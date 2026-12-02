@@ -1,0 +1,475 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA — Intelligence Through Evidence</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+
+<body class="dark">
+<div class="app-shell">
+
+  <aside class="sidebar" id="sidebar">
+    <a class="brand" href="#"><span class="brand-mark">✦</span><span>NOVA<span class="brand-dot">.</span></span></a>
+    <div class="side-label">WORKSPACE</div>
+    <button class="nav-link active" data-view="analyzer"><span class="nav-icon">⌕</span> News analyzer</button>
+    <button class="nav-link" data-view="insights"><span class="nav-icon">▥</span> Model insights</button>
+    <button class="nav-link" data-view="about"><span class="nav-icon">◈</span> About the project</button>
+
+    <div class="sidebar-bottom">
+      <div class="status-card">
+        <span class="status-dot"></span>
+        <div><b>System operational</b><small>NLP + live evidence · v3.0</small></div>
+      </div>
+      <div class="profile-row">
+        <div class="avatar">TL</div>
+        <div><b>Research workspace</b><small>Academic edition</small></div>
+        <span class="more">···</span>
+      </div>
+    </div>
+  </aside>
+
+  <main class="main-area">
+
+    <header class="topbar">
+      <button class="mobile-menu" id="mobileMenu">☰</button>
+      <div class="breadcrumb">Workspace <span>/</span> <b id="crumb">News analyzer</b></div>
+      <div class="top-actions">
+        <span class="live-pill"><i></i> MODEL ONLINE</span>
+        <button class="icon-btn" id="themeToggle" title="Toggle theme">◐</button>
+      </div>
+    </header>
+
+    <section class="view active-view" id="analyzerView">
+
+      <div class="page-heading">
+        <div>
+          <div class="overline">INTELLIGENCE, WITH CONTEXT</div>
+          <h1>See beyond the <em>headline.</em></h1>
+          <p>Explore text-based misinformation signals through an NLP baseline inspired by current research. Inspect language patterns, model scores and limitations.</p>
+        </div>
+        <div class="heading-chip"><span>✳</span> NLP-powered analysis</div>
+      </div>
+
+      <div class="hero-grid">
+
+        <section class="input-card">
+
+          <div class="card-head">
+            <div>
+              <span class="step-tag">01 / INPUT</span>
+              <h2>Analyze a story</h2>
+              <p>Paste a headline or article, or upload a screenshot.</p>
+            </div>
+            <span class="sparkle">✳</span>
+          </div>
+
+          <!-- SCREENSHOT UPLOAD -->
+          <div class="screenshot-upload-section">
+            <div class="upload-heading">
+              <span class="step-tag">SCREENSHOT INPUT</span>
+              <span class="upload-format-note">PNG · JPG · JPEG · WEBP</span>
+            </div>
+
+            <input
+              type="file"
+              id="screenshotInput"
+              accept="image/png,image/jpeg,image/webp"
+              hidden
+            >
+
+            <div
+              class="upload-dropzone"
+              id="uploadDropzone"
+              role="button"
+              tabindex="0"
+              aria-label="Upload a screenshot or drag and drop an image"
+            >
+              <div class="upload-icon">⇧</div>
+              <h3>Drop your screenshot here</h3>
+              <p>Drag and drop an image or browse your device</p>
+              <button type="button" class="upload-browse-btn" id="browseScreenshot">
+                Browse screenshot
+              </button>
+              <small>Maximum file size: 5 MB</small>
+            </div>
+
+            <div class="upload-preview hidden" id="uploadPreview">
+              <img id="screenshotPreview" alt="Screenshot preview">
+              <div class="upload-file-info">
+                <b id="screenshotName">Screenshot</b>
+                <span id="screenshotSize"></span>
+                <span id="ocrStatus">Waiting for OCR</span>
+              </div>
+              <button type="button" class="remove-upload-btn" id="removeScreenshot" aria-label="Remove screenshot">✕</button>
+            </div>
+
+            <div class="ocr-progress hidden" id="ocrProgress">
+              <div class="ocr-progress-track">
+                <div class="ocr-progress-fill" id="ocrProgressFill"></div>
+              </div>
+              <span id="ocrProgressText">Preparing text extraction…</span>
+            </div>
+
+            <p class="upload-error" id="uploadError" role="alert"></p>
+          </div>
+          <!-- END SCREENSHOT UPLOAD -->
+
+          <div class="textarea-wrap">
+            <textarea
+              id="newsInput"
+              maxlength="12000"
+              placeholder="Paste a news headline or article here, or extract text from a screenshot above…"
+            ></textarea>
+            <div class="textarea-meta">
+              <span id="charCount">0 characters</span>
+              <span>MAX 12,000</span>
+            </div>
+          </div>
+
+          <div class="sample-row">
+            <span>TRY A SAMPLE</span>
+            <button class="sample-chip" data-sample="real">Verified-style report</button>
+            <button class="sample-chip" data-sample="fake">Sensational claim</button>
+          </div>
+
+          <div class="input-footer">
+            <span class="privacy-note">⌑ &nbsp;Text is processed locally by this app.</span>
+            <div class="action-group">
+              <button class="secondary-btn" id="investigateBtn">Search live evidence <span>⌕</span></button>
+              <button class="primary-btn" id="analyzeBtn">Analyze story <span>↗</span></button>
+            </div>
+          </div>
+
+          <div class="error-msg" id="errorMsg"></div>
+
+        </section>
+
+        <section class="side-note-card">
+          <div class="note-orb">✳</div>
+          <div class="overline light">A MORE THOUGHTFUL READ</div>
+          <h3>Not just a label.<br><em>A closer look.</em></h3>
+          <p>NOVA studies text patterns that may appear in misleading content and shows you what the model noticed.</p>
+          <div class="note-divider"></div>
+          <div class="note-stat"><b>01</b><span>Language pattern analysis</span></div>
+          <div class="note-stat"><b>02</b><span>ML + Deep Learning comparison</span></div>
+          <div class="note-stat"><b>03</b><span>Screenshot text extraction</span></div>
+        </section>
+
+      </div>
+
+      <div class="section-title">
+        <div>
+          <span class="step-tag">02 / RESULTS</span>
+          <h2>Analysis overview</h2>
+        </div>
+        <span class="muted" id="resultHint">Your results will appear here</span>
+      </div>
+
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">⌁</div>
+        <b>Ready when you are</b>
+        <span>Submit a story above to see its language analysis and model output.</span>
+      </div>
+
+      <div id="resultsPanel" class="results-panel hidden">
+
+        <div class="result-top-grid">
+
+          <div class="prediction-card" id="predictionCard">
+            <div class="result-kicker">MODEL CLASSIFICATION <span>● LIVE RESULT</span></div>
+            <div class="prediction-main">
+              <div>
+                <div class="prediction-label" id="predictionLabel">—</div>
+                <h3 id="predictionTitle">—</h3>
+                <p id="predictionCopy">—</p>
+              </div>
+              <div class="confidence-ring" id="confidenceRing">
+                <div>
+                  <b id="confidenceValue">—</b>
+                  <small>MODEL SCORE</small>
+                </div>
+              </div>
+            </div>
+            <div class="prob-bars">
+              <div><span>REAL</span><div class="bar-track"><i id="realBar"></i></div><b id="realPct">—</b></div>
+              <div><span>FAKE</span><div class="bar-track"><i id="fakeBar"></i></div><b id="fakePct">—</b></div>
+            </div>
+          </div>
+
+          <div class="stats-card">
+            <div class="mini-card-head">TEXT SNAPSHOT <span>↗</span></div>
+            <div class="stat-grid">
+              <div><b id="wordCount">—</b><span>Words</span></div>
+              <div><b id="sentenceCount">—</b><span>Sentences</span></div>
+              <div><b id="readingTime">—</b><span>Reading time</span></div>
+              <div><b id="vocabDiversity">—</b><span>Vocabulary diversity</span></div>
+            </div>
+            <div class="snapshot-foot">A quick profile of the submitted text.</div>
+          </div>
+
+        </div>
+
+        <div class="certainty-strip" id="certaintyStrip">
+          <div>
+            <span class="step-tag">MODEL CERTAINTY</span>
+            <b id="certaintyLabel">—</b>
+          </div>
+          <p id="certaintyNote">—</p>
+        </div>
+
+        <!-- NOVA 3.0: AI MODEL COMPARISON -->
+        <div class="detail-card model-comparison-card">
+          <div class="detail-heading">
+            <div>
+              <span class="step-tag">03 / AI MODEL COMPARISON</span>
+              <h3>Two models. Two perspectives.</h3>
+              <p>Compare traditional machine learning with transformer-based deep learning.</p>
+            </div>
+            <span class="detail-icon">✳</span>
+          </div>
+
+          <div class="model-comparison-grid">
+
+            <div class="model-result" id="lrResult">
+              <span class="model-type">MACHINE LEARNING</span>
+              <h4>Logistic Regression</h4>
+              <div class="model-prediction" id="lrPrediction">Waiting for analysis</div>
+              <div class="model-score">
+                <span>FAKE</span>
+                <b id="lrFakeScore">—</b>
+              </div>
+              <div class="model-score">
+                <span>REAL</span>
+                <b id="lrRealScore">—</b>
+              </div>
+            </div>
+
+            <div class="model-result" id="bertResult">
+              <span class="model-type">DEEP LEARNING</span>
+              <h4>DistilBERT</h4>
+              <div class="model-prediction" id="bertPrediction">Waiting for analysis</div>
+              <div class="model-score">
+                <span>FAKE</span>
+                <b id="bertFakeScore">—</b>
+              </div>
+              <div class="model-score">
+                <span>REAL</span>
+                <b id="bertRealScore">—</b>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="model-agreement" id="modelAgreement">
+            Both model results will appear here.
+          </div>
+
+          <div class="fine-print">
+            Model scores are not calibrated probabilities and do not establish factual accuracy. Disagreement requires further investigation.
+          </div>
+        </div>
+        <!-- END NOVA 3.0 MODEL COMPARISON -->
+
+        <div class="detail-grid">
+
+          <div class="detail-card">
+            <div class="detail-heading">
+              <div>
+                <span class="step-tag">04 / EXPLANATION</span>
+                <h3>Language signals</h3>
+                <p>Terms that have learned associations in this model.</p>
+              </div>
+              <span class="detail-icon">⌘</span>
+            </div>
+            <div id="signalsList" class="signal-list"></div>
+            <div class="fine-print">Associations are learned from this project's training examples; they are not evidence of truth or deception.</div>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-heading">
+              <div>
+                <span class="step-tag">05 / WRITING PATTERNS</span>
+                <h3>Style observations</h3>
+                <p>Simple rule-based checks for common patterns.</p>
+              </div>
+              <span class="detail-icon">⌗</span>
+            </div>
+            <div id="flagsList" class="flags-list"></div>
+          </div>
+
+        </div>
+
+        <div class="detail-card verification-card">
+          <div class="detail-heading">
+            <div>
+              <span class="step-tag">06 / VERIFICATION SUPPORT</span>
+              <h3>Evidence checklist</h3>
+              <p>Signals that can guide a human fact-check. These checks do not verify a claim.</p>
+            </div>
+            <span class="detail-icon">✓</span>
+          </div>
+          <div id="checksList" class="checks-list"></div>
+        </div>
+
+        <div class="detail-card live-evidence-card">
+          <div class="detail-heading">
+            <div>
+              <span class="step-tag">07 / REAL-WORLD EVIDENCE</span>
+              <h3>Live news & published fact-checks</h3>
+              <p>Search current indexed news coverage and published ClaimReview fact-checks. Search matches are context, not verdicts.</p>
+            </div>
+            <span class="detail-icon">◎</span>
+          </div>
+          <div id="evidenceStatus" class="evidence-status">Run “Search live evidence” to retrieve related news coverage.</div>
+          <div id="evidenceResults" class="evidence-results"></div>
+        </div>
+
+        <div class="disclaimer" id="disclaimer">
+          <span>ⓘ</span>
+          <p>—</p>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="view" id="insightsView">
+      <div class="page-heading compact">
+        <div>
+          <div class="overline">MODEL TRANSPARENCY</div>
+          <h1>Inside the <em>model.</em></h1>
+          <p>Review the baseline classifier using the evaluation measures commonly reported in fake-news detection research.</p>
+        </div>
+      </div>
+
+      <div class="insight-metrics" id="metricCards">
+        <div class="metric-tile"><span>ACCURACY</span><b>—</b><small>Test split</small></div>
+        <div class="metric-tile"><span>PRECISION</span><b>—</b><small>FAKE class</small></div>
+        <div class="metric-tile"><span>RECALL</span><b>—</b><small>FAKE class</small></div>
+        <div class="metric-tile"><span>F1 SCORE</span><b>—</b><small>FAKE class</small></div>
+      </div>
+
+      <div class="insight-grid">
+        <div class="detail-card chart-card">
+          <div class="detail-heading">
+            <div>
+              <span class="step-tag">EVALUATION</span>
+              <h3>Confusion matrix</h3>
+              <p>Correct and incorrect predictions in the test split.</p>
+            </div>
+          </div>
+          <div class="matrix-wrap"><canvas id="matrixChart"></canvas></div>
+        </div>
+
+        <div class="detail-card">
+          <span class="step-tag">MODEL SPECIFICATION</span>
+          <h3>What powers NOVA?</h3>
+          <div class="spec-list">
+            <div><span>Feature extraction</span><b>TF-IDF</b></div>
+            <div><span>Classifier</span><b>Logistic Regression</b></div>
+            <div><span>Text features</span><b>Unigrams + bigrams</b></div>
+            <div><span>Vocabulary cap</span><b>5,000 features</b></div>
+            <div><span>Evaluation</span><b>Stratified hold-out</b></div>
+          </div>
+          <div class="model-note">The dataset contains a small set of manually written educational examples. Scores can be inflated by its simplicity and should not be generalized to real-world news.</div>
+        </div>
+      </div>
+
+      <div class="detail-card metric-explain">
+        <span class="step-tag">METRIC GUIDE</span>
+        <h3>How to read the scores</h3>
+        <div class="metric-guide">
+          <div><b>Accuracy</b><p>How many test predictions were correct overall.</p></div>
+          <div><b>Precision</b><p>How often a predicted FAKE example was correct.</p></div>
+          <div><b>Recall</b><p>How many actual FAKE test examples the model identified.</p></div>
+          <div><b>F1-score</b><p>A balance between precision and recall.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="view" id="aboutView">
+      <div class="page-heading compact">
+        <div>
+          <div class="overline">THE THINKING BEHIND THE TOOL</div>
+          <h1>Built to explore <em>language.</em></h1>
+          <p>A research prototype combining local NLP pattern analysis with live news discovery and optional published fact-check retrieval.</p>
+        </div>
+      </div>
+
+      <div class="about-hero">
+        <span class="step-tag">PROJECT ABSTRACT</span>
+        <h2>Can language patterns help us read more critically?</h2>
+        <p>NOVA combines a traditional NLP classifier with live related-news discovery and optional published ClaimReview retrieval. It displays source metadata and links so a human can inspect coverage and fact-checks. It does not automatically prove a claim true or false. The next research stages include transformer-based NLP, image-text consistency, multilingual evaluation and source-aware testing.</p>
+      </div>
+
+      <div class="detail-grid about-grid">
+        <div class="detail-card">
+          <span class="step-tag">IMPLEMENTED BASELINE</span>
+          <h3>How NOVA works</h3>
+          <div class="pipeline">
+            <div><b>01</b><span><strong>Text input</strong><small>A headline or article body is submitted (single modality).</small></span></div>
+            <div><b>02</b><span><strong>Text preprocessing</strong><small>Whitespace normalization and tokenization.</small></span></div>
+            <div><b>03</b><span><strong>TF-IDF features</strong><small>Unigrams and bigrams represent the submitted text numerically.</small></span></div>
+            <div><b>04</b><span><strong>Logistic Regression</strong><small>A supervised baseline estimates REAL/FAKE class probabilities.</small></span></div>
+            <div><b>05</b><span><strong>Explainable output</strong><small>Feature associations, style observations and test metrics are displayed.</small></span></div>
+          </div>
+          <div class="scope-note">
+            <b>Implementation scope</b>
+            <p>The bundled training set is a small illustrative dataset. Live news retrieval is separate from the trained classifier. Transformer fine-tuning and full multimodal claim verification are future stages.</p>
+          </div>
+        </div>
+
+        <div class="detail-card">
+          <span class="step-tag">RESEARCH FOUNDATION</span>
+          <h3>What the review reports</h3>
+          <p class="body-copy">Nasser et al. (2025) systematically reviewed 121 eligible studies selected from 963 records covering 2018–2025. The review finds Transformers and RNNs are the most popular deep-learning approaches, followed by CNNs.</p>
+          <div class="research-facts">
+            <div><b>Modalities reviewed</b><span>News text, images, video, audio and user-profile/social-context information.</span></div>
+            <div><b>Common datasets</b><span>Twitter and Weibo are highlighted as frequently used datasets.</span></div>
+            <div><b>Common metrics</b><span>Accuracy, precision, recall and F-score; the review also discusses AUC, false-negative rate and cross-entropy loss.</span></div>
+          </div>
+          <div class="citation-box">
+            Nasser, M. et al. (2025). <i>A systematic review of multimodal fake news detection on social media using deep learning models.</i> Results in Engineering, 26, 104752.<br>
+            <a href="https://doi.org/10.1016/j.rineng.2025.104752" target="_blank" rel="noopener">Read research paper ↗</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="detail-card research-roadmap">
+        <span class="step-tag">RESEARCH-ALIGNED EXTENSIONS</span>
+        <h3>From text baseline to multimodal research</h3>
+        <div class="roadmap-grid">
+          <div><b>01 · Visual verification</b><p>Explore image features and text–image consistency.</p></div>
+          <div><b>02 · Video and audio</b><p>Study video-frame, speech and cross-modal consistency signals.</p></div>
+          <div><b>03 · Social context</b><p>Investigate user profiles, credibility and information-spread patterns, subject to privacy safeguards.</p></div>
+          <div><b>04 · Advanced models</b><p>Compare Transformer, RNN/GRU and CNN approaches against the simple baseline.</p></div>
+          <div><b>05 · Explainability</b><p>Make model decisions easier to inspect and communicate.</p></div>
+          <div><b>06 · Multilingual and real-time</b><p>Evaluate language transfer and timely detection on appropriate datasets.</p></div>
+        </div>
+      </div>
+
+      <div class="disclaimer">
+        <span>ⓘ</span>
+        <p><b>Important limitation:</b> NOVA combines a locally trained text-pattern classifier with live news discovery and optional published fact-check retrieval. Live coverage is not proof of truth, and no automated verdict is issued. Benchmark training and independent source verification are still required for robust claims assessment.</p>
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2026 NOVA</span>
+      <span>Designed for clarity. Built for learning.</span>
+      <span>Natural Language Processing Project</span>
+    </footer>
+
+  </main>
+</div>
+
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

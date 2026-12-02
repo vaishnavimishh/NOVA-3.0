@@ -1,0 +1,100 @@
+{
+    "GossipCop_to_PolitiFact": {
+        "train_source": "GossipCop",
+        "test_source": "PolitiFact",
+        "training_records": 18548,
+        "validation_records": 2061,
+        "testing_records": 976,
+        "accuracy": 0.5963114754098361,
+        "precision": 0.5982694684796045,
+        "recall": 0.8752260397830018,
+        "macro_f1": 0.5214614599666492,
+        "roc_auc": 0.4685468046631526,
+        "classification_report": {
+            "FAKE": {
+                "precision": 0.5868263473053892,
+                "recall": 0.23167848699763594,
+                "f1-score": 0.33220338983050846,
+                "support": 423.0
+            },
+            "REAL": {
+                "precision": 0.5982694684796045,
+                "recall": 0.8752260397830018,
+                "f1-score": 0.71071953010279,
+                "support": 553.0
+            },
+            "accuracy": 0.5963114754098361,
+            "macro avg": {
+                "precision": 0.5925479078924969,
+                "recall": 0.5534522633903189,
+                "f1-score": 0.5214614599666492,
+                "support": 976.0
+            },
+            "weighted avg": {
+                "precision": 0.5933100010034845,
+                "recall": 0.5963114754098361,
+                "f1-score": 0.5466700143905204,
+                "support": 976.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                98,
+                325
+            ],
+            [
+                69,
+                484
+            ]
+        ]
+    },
+    "PolitiFact_to_GossipCop": {
+        "train_source": "PolitiFact",
+        "test_source": "GossipCop",
+        "training_records": 878,
+        "validation_records": 98,
+        "testing_records": 20609,
+        "accuracy": 0.35353486340919016,
+        "precision": 0.8023088023088023,
+        "recall": 0.210645955673423,
+        "macro_f1": 0.3529605437687934,
+        "roc_auc": 0.5652425874006359,
+        "classification_report": {
+            "FAKE": {
+                "precision": 0.24010698437784936,
+                "recall": 0.827745180217938,
+                "f1-score": 0.3722376666823729,
+                "support": 4772.0
+            },
+            "REAL": {
+                "precision": 0.8023088023088023,
+                "recall": 0.210645955673423,
+                "f1-score": 0.3336834208552138,
+                "support": 15837.0
+            },
+            "accuracy": 0.35353486340919016,
+            "macro avg": {
+                "precision": 0.5212078933433258,
+                "recall": 0.5191955679456804,
+                "f1-score": 0.3529605437687934,
+                "support": 20609.0
+            },
+            "weighted avg": {
+                "precision": 0.6721313519149691,
+                "recall": 0.35353486340919016,
+                "f1-score": 0.3426106303795577,
+                "support": 20609.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                3950,
+                822
+            ],
+            [
+                12501,
+                3336
+            ]
+        ]
+    }
+}

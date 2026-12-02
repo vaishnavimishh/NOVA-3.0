@@ -1,0 +1,3 @@
+source,total_records,correct_predictions,accuracy,error_count
+GossipCop,4132,3535,0.8555179090029041,597
+PolitiFact,185,146,0.7891891891891892,39

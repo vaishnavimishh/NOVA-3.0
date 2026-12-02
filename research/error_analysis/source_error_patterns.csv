@@ -1,0 +1,5 @@
+source,actual,predicted,count
+GossipCop,FAKE,REAL,253
+GossipCop,REAL,FAKE,344
+PolitiFact,FAKE,REAL,21
+PolitiFact,REAL,FAKE,18

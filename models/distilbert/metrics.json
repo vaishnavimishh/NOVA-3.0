@@ -1,0 +1,55 @@
+{
+    "model": "DistilBERT",
+    "base_model": "distilbert/distilbert-base-uncased",
+    "device": "mps",
+    "epochs": 2,
+    "batch_size": 8,
+    "max_length": 128,
+    "learning_rate": 2e-05,
+    "test_records": 4317,
+    "metrics": {
+        "loss": 0.5046707015036157,
+        "accuracy": 0.8526754690757471,
+        "precision": 0.9141065830721004,
+        "recall": 0.8895668090298963,
+        "macro_f1": 0.8040204749741751,
+        "roc_auc": 0.891133088381669
+    },
+    "classification_report": {
+        "FAKE": {
+            "precision": 0.678793256433008,
+            "recall": 0.7362848893166506,
+            "f1-score": 0.7063711911357341,
+            "support": 1039.0
+        },
+        "REAL": {
+            "precision": 0.9141065830721004,
+            "recall": 0.8895668090298963,
+            "f1-score": 0.9016697588126159,
+            "support": 3278.0
+        },
+        "accuracy": 0.8526754690757471,
+        "macro avg": {
+            "precision": 0.7964499197525542,
+            "recall": 0.8129258491732734,
+            "f1-score": 0.8040204749741751,
+            "support": 4317.0
+        },
+        "weighted avg": {
+            "precision": 0.8574722197693398,
+            "recall": 0.8526754690757471,
+            "f1-score": 0.8546660034694887,
+            "support": 4317.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            765,
+            274
+        ],
+        [
+            362,
+            2916
+        ]
+    ]
+}

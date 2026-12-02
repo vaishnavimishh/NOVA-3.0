@@ -1,0 +1,163 @@
+Experiment,Metric,Value
+ML Baseline,Logistic Regression.accuracy,0.82302524901552
+ML Baseline,Logistic Regression.precision_real,0.9121311475409836
+ML Baseline,Logistic Regression.recall_real,0.8486882245271506
+ML Baseline,Logistic Regression.macro_f1,0.7739785619441615
+ML Baseline,Logistic Regression.roc_auc,0.868538675605034
+ML Baseline,Logistic Regression.confusion_matrix[0][0],771
+ML Baseline,Logistic Regression.confusion_matrix[0][1],268
+ML Baseline,Logistic Regression.confusion_matrix[1][0],496
+ML Baseline,Logistic Regression.confusion_matrix[1][1],2782
+ML Baseline,Linear SVM.accuracy,0.8156126940004633
+ML Baseline,Linear SVM.precision_real,0.8998067010309279
+ML Baseline,Linear SVM.recall_real,0.8520439292251373
+ML Baseline,Linear SVM.macro_f1,0.7609053103950776
+ML Baseline,Linear SVM.roc_auc,0.8545433111694551
+ML Baseline,Linear SVM.confusion_matrix[0][0],728
+ML Baseline,Linear SVM.confusion_matrix[0][1],311
+ML Baseline,Linear SVM.confusion_matrix[1][0],485
+ML Baseline,Linear SVM.confusion_matrix[1][1],2793
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.accuracy,0.6075819672131147
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.precision_real,0.6098191214470284
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.recall_real,0.8535262206148282
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.macro_f1,0.5492895252449133
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.roc_auc,0.5749276458945191
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.confusion_matrix[0][0],121
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.confusion_matrix[0][1],302
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.confusion_matrix[1][0],81
+Cross-Source ML,GossipCop_to_PolitiFact.Logistic Regression.confusion_matrix[1][1],472
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.accuracy,0.5860655737704918
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.precision_real,0.6047819971870605
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.recall_real,0.7775768535262206
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.macro_f1,0.5465852222549308
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.roc_auc,0.5774498864991727
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.confusion_matrix[0][0],142
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.confusion_matrix[0][1],281
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.confusion_matrix[1][0],123
+Cross-Source ML,GossipCop_to_PolitiFact.Linear SVM.confusion_matrix[1][1],430
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.accuracy,0.48308991217429276
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.precision_real,0.7568370986920333
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.recall_real,0.4822883121803372
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.macro_f1,0.4461859136705165
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.roc_auc,0.47903679093294366
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.confusion_matrix[0][0],2318
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.confusion_matrix[0][1],2454
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.confusion_matrix[1][0],8199
+Cross-Source ML,PolitiFact_to_GossipCop.Logistic Regression.confusion_matrix[1][1],7638
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.accuracy,0.49352224756174484
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.precision_real,0.7559981033665244
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.recall_real,0.5033781650565132
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.macro_f1,0.4503962704948935
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.roc_auc,0.47600874552843214
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.confusion_matrix[0][0],2199
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.confusion_matrix[0][1],2573
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.confusion_matrix[1][0],7865
+Cross-Source ML,PolitiFact_to_GossipCop.Linear SVM.confusion_matrix[1][1],7972
+Domain Shift,GossipCop.accuracy,0.828327388115522
+Domain Shift,GossipCop.macro_f1,0.7747006092407658
+Domain Shift,GossipCop.roc_auc,0.8748961144366951
+Domain Shift,PolitiFact.accuracy,0.8217634746206175
+Domain Shift,PolitiFact.macro_f1,0.8170511006828416
+Domain Shift,PolitiFact.roc_auc,0.9014109479991834
+Source Identification,accuracy,0.9675700718091267
+Source Identification,balanced_accuracy,0.899962676818572
+Source Identification,macro_f1,0.8399190139278245
+Source Identification,confusion_matrix[0][0],4016
+Source Identification,confusion_matrix[0][1],106
+Source Identification,confusion_matrix[1][0],34
+Source Identification,confusion_matrix[1][1],161
+Label-Source Bias,chi_square,206.65686362681956
+Label-Source Bias,p_value,7.366661183959534e-47
+Label-Source Bias,degrees_of_freedom,1
+Label-Source Bias,cramers_v,0.09784730996790614
+Label-Source Bias,source_only_accuracy,0.7593236043548761
+DistilBERT,epochs,2
+DistilBERT,batch_size,8
+DistilBERT,max_length,128
+DistilBERT,learning_rate,2e-05
+DistilBERT,test_records,4317
+DistilBERT,metrics.loss,0.5046707015036157
+DistilBERT,metrics.accuracy,0.8526754690757471
+DistilBERT,metrics.precision,0.9141065830721004
+DistilBERT,metrics.recall,0.8895668090298963
+DistilBERT,metrics.macro_f1,0.8040204749741751
+DistilBERT,metrics.roc_auc,0.891133088381669
+DistilBERT,classification_report.FAKE.precision,0.678793256433008
+DistilBERT,classification_report.FAKE.recall,0.7362848893166506
+DistilBERT,classification_report.FAKE.f1-score,0.7063711911357341
+DistilBERT,classification_report.FAKE.support,1039.0
+DistilBERT,classification_report.REAL.precision,0.9141065830721004
+DistilBERT,classification_report.REAL.recall,0.8895668090298963
+DistilBERT,classification_report.REAL.f1-score,0.9016697588126159
+DistilBERT,classification_report.REAL.support,3278.0
+DistilBERT,classification_report.accuracy,0.8526754690757471
+DistilBERT,classification_report.macro avg.precision,0.7964499197525542
+DistilBERT,classification_report.macro avg.recall,0.8129258491732734
+DistilBERT,classification_report.macro avg.f1-score,0.8040204749741751
+DistilBERT,classification_report.macro avg.support,4317.0
+DistilBERT,classification_report.weighted avg.precision,0.8574722197693398
+DistilBERT,classification_report.weighted avg.recall,0.8526754690757471
+DistilBERT,classification_report.weighted avg.f1-score,0.8546660034694887
+DistilBERT,classification_report.weighted avg.support,4317.0
+DistilBERT,confusion_matrix[0][0],765
+DistilBERT,confusion_matrix[0][1],274
+DistilBERT,confusion_matrix[1][0],362
+DistilBERT,confusion_matrix[1][1],2916
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.training_records,18548
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.validation_records,2061
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.testing_records,976
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.accuracy,0.5963114754098361
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.precision,0.5982694684796045
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.recall,0.8752260397830018
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.macro_f1,0.5214614599666492
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.roc_auc,0.4685468046631526
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.FAKE.precision,0.5868263473053892
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.FAKE.recall,0.23167848699763594
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.FAKE.f1-score,0.33220338983050846
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.FAKE.support,423.0
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.REAL.precision,0.5982694684796045
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.REAL.recall,0.8752260397830018
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.REAL.f1-score,0.71071953010279
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.REAL.support,553.0
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.accuracy,0.5963114754098361
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.macro avg.precision,0.5925479078924969
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.macro avg.recall,0.5534522633903189
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.macro avg.f1-score,0.5214614599666492
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.macro avg.support,976.0
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.weighted avg.precision,0.5933100010034845
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.weighted avg.recall,0.5963114754098361
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.weighted avg.f1-score,0.5466700143905204
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.classification_report.weighted avg.support,976.0
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.confusion_matrix[0][0],98
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.confusion_matrix[0][1],325
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.confusion_matrix[1][0],69
+Strict Cross-Source DistilBERT,GossipCop_to_PolitiFact.confusion_matrix[1][1],484
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.training_records,878
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.validation_records,98
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.testing_records,20609
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.accuracy,0.35353486340919016
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.precision,0.8023088023088023
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.recall,0.210645955673423
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.macro_f1,0.3529605437687934
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.roc_auc,0.5652425874006359
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.FAKE.precision,0.24010698437784936
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.FAKE.recall,0.827745180217938
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.FAKE.f1-score,0.3722376666823729
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.FAKE.support,4772.0
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.REAL.precision,0.8023088023088023
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.REAL.recall,0.210645955673423
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.REAL.f1-score,0.3336834208552138
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.REAL.support,15837.0
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.accuracy,0.35353486340919016
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.macro avg.precision,0.5212078933433258
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.macro avg.recall,0.5191955679456804
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.macro avg.f1-score,0.3529605437687934
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.macro avg.support,20609.0
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.weighted avg.precision,0.6721313519149691
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.weighted avg.recall,0.35353486340919016
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.weighted avg.f1-score,0.3426106303795577
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.classification_report.weighted avg.support,20609.0
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.confusion_matrix[0][0],3950
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.confusion_matrix[0][1],822
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.confusion_matrix[1][0],12501
+Strict Cross-Source DistilBERT,PolitiFact_to_GossipCop.confusion_matrix[1][1],3336

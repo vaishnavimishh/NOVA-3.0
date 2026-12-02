@@ -1,0 +1,42 @@
+{
+  "accuracy": 0.9375,
+  "precision": 0.8888888888888888,
+  "recall": 1.0,
+  "f1": 0.9411764705882353,
+  "y_true": [
+    "FAKE",
+    "REAL",
+    "REAL",
+    "REAL",
+    "FAKE",
+    "FAKE",
+    "REAL",
+    "FAKE",
+    "FAKE",
+    "FAKE",
+    "FAKE",
+    "FAKE",
+    "REAL",
+    "REAL",
+    "REAL",
+    "REAL"
+  ],
+  "y_pred": [
+    "FAKE",
+    "REAL",
+    "REAL",
+    "REAL",
+    "FAKE",
+    "FAKE",
+    "REAL",
+    "FAKE",
+    "FAKE",
+    "FAKE",
+    "FAKE",
+    "FAKE",
+    "REAL",
+    "REAL",
+    "FAKE",
+    "REAL"
+  ]
+}
