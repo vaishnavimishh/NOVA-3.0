@@ -47,3 +47,7 @@ data/
 checkpoints/
 runs/
 wandb/
+
+# NOVA strict cross-source V2 model weights
+models/distilbert_strict_cross_source_v2/GossipCop/
+models/distilbert_strict_cross_source_v2/PolitiFact/

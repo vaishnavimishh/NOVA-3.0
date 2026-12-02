@@ -1,0 +1,122 @@
+{
+    "GossipCop_to_PolitiFact": {
+        "train_source": "GossipCop",
+        "test_source": "PolitiFact",
+        "random_seed": 42,
+        "epochs": 2,
+        "training_records": 18548,
+        "validation_records": 2061,
+        "test_records": 976,
+        "exact_cross_source_overlaps_removed": 0,
+        "best_validation_macro_f1": 0.7949705564235068,
+        "metrics": {
+            "accuracy": 0.5153688524590164,
+            "balanced_accuracy": 0.5017527434710306,
+            "precision_real": 0.5680272108843537,
+            "recall_real": 0.6039783001808319,
+            "macro_f1": 0.5011103894630253,
+            "roc_auc_real": 0.46330139920228797
+        },
+        "classification_report": {
+            "FAKE": {
+                "precision": 0.43556701030927836,
+                "recall": 0.39952718676122934,
+                "f1-score": 0.41676942046855736,
+                "support": 423.0
+            },
+            "REAL": {
+                "precision": 0.5680272108843537,
+                "recall": 0.6039783001808319,
+                "f1-score": 0.5854513584574934,
+                "support": 553.0
+            },
+            "accuracy": 0.5153688524590164,
+            "macro avg": {
+                "precision": 0.501797110596816,
+                "recall": 0.5017527434710306,
+                "f1-score": 0.5011103894630253,
+                "support": 976.0
+            },
+            "weighted avg": {
+                "precision": 0.5106187428072463,
+                "recall": 0.5153688524590164,
+                "f1-score": 0.5123443300053213,
+                "support": 976.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                169,
+                254
+            ],
+            [
+                219,
+                334
+            ]
+        ],
+        "confusion_matrix_label_order": [
+            "FAKE",
+            "REAL"
+        ]
+    },
+    "PolitiFact_to_GossipCop": {
+        "train_source": "PolitiFact",
+        "test_source": "GossipCop",
+        "random_seed": 42,
+        "epochs": 2,
+        "training_records": 878,
+        "validation_records": 98,
+        "test_records": 20609,
+        "exact_cross_source_overlaps_removed": 0,
+        "best_validation_macro_f1": 0.8621659634317862,
+        "metrics": {
+            "accuracy": 0.4337910621573099,
+            "balanced_accuracy": 0.5339334617052462,
+            "precision_real": 0.804856641310708,
+            "recall_real": 0.3474142830081455,
+            "macro_f1": 0.42805438670370405,
+            "roc_auc_real": 0.5636619810971379
+        },
+        "classification_report": {
+            "FAKE": {
+                "precision": 0.24961881942931824,
+                "recall": 0.720452640402347,
+                "f1-score": 0.3707737934753303,
+                "support": 4772.0
+            },
+            "REAL": {
+                "precision": 0.804856641310708,
+                "recall": 0.3474142830081455,
+                "f1-score": 0.4853349799320778,
+                "support": 15837.0
+            },
+            "accuracy": 0.4337910621573099,
+            "macro avg": {
+                "precision": 0.5272377303700131,
+                "recall": 0.5339334617052462,
+                "f1-score": 0.42805438670370405,
+                "support": 20609.0
+            },
+            "weighted avg": {
+                "precision": 0.6762916994883007,
+                "recall": 0.4337910621573099,
+                "f1-score": 0.45880841475319484,
+                "support": 20609.0
+            }
+        },
+        "confusion_matrix": [
+            [
+                3438,
+                1334
+            ],
+            [
+                10335,
+                5502
+            ]
+        ],
+        "confusion_matrix_label_order": [
+            "FAKE",
+            "REAL"
+        ]
+    }
+}
