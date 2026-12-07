@@ -8,6 +8,9 @@ const samples = {
 
 const input = $("newsInput");
 
+// Keep the original screenshot File so it can be sent to the VLM service.
+let selectedImageFile = null;
+
 input.addEventListener("input", () => {
     $("charCount").textContent = `${input.value.length.toLocaleString()} characters`;
 });
@@ -34,12 +37,7 @@ document.querySelectorAll(".nav-link").forEach(btn => {
 
         if (name === "insights") loadMetrics();
 
-        $("sidebar").classList.remove("open");
     });
-});
-
-$("mobileMenu").addEventListener("click", () => {
-    $("sidebar").classList.toggle("open");
 });
 
 $("themeToggle").addEventListener("click", () => {
@@ -110,7 +108,7 @@ function renderResult(d) {
             '<div class="signal-row"><span class="signal-term">No influential vocabulary matches</span><span class="signal-badge">Neutral</span></div>';
     }
 
-    d.signals.forEach(s => {
+    d.signals.slice(0, 5).forEach(s => {
         const row = document.createElement("div");
         row.className = "signal-row";
 
@@ -126,61 +124,10 @@ function renderResult(d) {
         signals.append(row);
     });
 
-    const flags = $("flagsList");
-    flags.innerHTML = "";
-
-    d.flags.forEach(f => {
-        const row = document.createElement("div");
-        row.className = "flag-row";
-
-        const dot = document.createElement("i");
-        dot.className = "flag-dot";
-        dot.style.background = f.level === "medium" ? "#b69b5d" : "#7f9f7b";
-
-        const text = document.createElement("div");
-
-        const b = document.createElement("b");
-        b.textContent = f.title;
-
-        const small = document.createElement("small");
-        small.textContent = f.detail;
-
-        text.append(b, small);
-        row.append(dot, text);
-        flags.append(row);
-    });
-
-    const checks = $("checksList");
-    checks.innerHTML = "";
-
-    d.checks.forEach(c => {
-        const row = document.createElement("div");
-        row.className = "check-row";
-
-        const head = document.createElement("div");
-        head.className = "check-head";
-
-        const label = document.createElement("b");
-        label.textContent = c.label;
-
-        const status = document.createElement("span");
-        status.className = "check-status " +
-            (c.status === "Found" || c.status.includes("found") ? "found" : "missing");
-        status.textContent = c.status;
-
-        head.append(label, status);
-
-        const detail = document.createElement("small");
-        detail.textContent = c.detail;
-
-        row.append(head, detail);
-        checks.append(row);
-    });
-
     $("disclaimer").querySelector("p").textContent = d.disclaimer;
 }
 
-// NOVA 3.0: ML AND DEEP LEARNING MODEL COMPARISON
+// NOVA 3.0: MODEL COMPARISON HELPER
 function renderModelComparison(data) {
     const ml = data.models.logistic_regression;
     const bert = data.models.distilbert;
@@ -253,7 +200,7 @@ function renderModelComparison(data) {
     }
 }
 
-// ANALYZE STORY: EXISTING ANALYSIS + NOVA 3.0 MODELS
+// ANALYZE STORY: DISTILBERT AS THE PRIMARY VISIBLE MODEL
 $("analyzeBtn").addEventListener("click", async () => {
     const text = input.value.trim();
     $("errorMsg").textContent = "";
@@ -266,9 +213,10 @@ $("analyzeBtn").addEventListener("click", async () => {
 
     const btn = $("analyzeBtn");
     btn.disabled = true;
-    btn.innerHTML = 'Analyzing <span>✳</span>';
+    btn.textContent = "Analyzing...";
 
     try {
+        // Keep the existing text statistics, language signals and checks.
         const res = await fetch("/api/analyze", {
             method: "POST",
             headers: { "Content-Type": "application/json" },
@@ -278,39 +226,71 @@ $("analyzeBtn").addEventListener("click", async () => {
         const data = await res.json();
 
         if (!res.ok) {
-            throw new Error(data.error || "Analysis failed.");
+            throw new Error(data.error || "Text analysis failed.");
         }
 
         renderResult(data);
 
-        $("modelAgreement").textContent =
-            "Running Machine Learning and Deep Learning models…";
+        // Use DistilBERT as the primary visible prediction.
+        const novaRes = await fetch("/api/nova-predict", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ text })
+        });
 
-        try {
-            const novaRes = await fetch("/api/nova-predict", {
-                method: "POST",
-                headers: { "Content-Type": "application/json" },
-                body: JSON.stringify({ text })
-            });
+        const novaData = await novaRes.json();
 
-            const novaData = await novaRes.json();
+        if (!novaRes.ok) {
+            throw new Error(novaData.error || "DistilBERT prediction failed.");
+        }
 
-            if (!novaRes.ok) {
-                throw new Error(novaData.error || "Model comparison failed.");
-            }
+        const bert = novaData.models?.distilbert;
 
-            renderModelComparison(novaData);
+        if (!bert || !bert.scores) {
+            throw new Error("DistilBERT result is unavailable.");
+        }
 
-        } catch (modelError) {
-            $("modelAgreement").textContent =
-                `Model comparison unavailable: ${modelError.message}`;
+        const prediction = bert.prediction;
+        const score = bert.scores[prediction];
+        const fake = prediction === "FAKE";
+
+        // Replace the older classifier's headline result with DistilBERT.
+        $("predictionCard").style.borderColor = fake ? "#9a6658" : "#789574";
+        $("predictionLabel").textContent = "DistilBERT model prediction";
+        $("predictionTitle").textContent = prediction;
+        $("predictionCopy").textContent =
+            "This is a text-pattern prediction, not factual verification. " +
+            "Opinion and editorial articles can also be misclassified.";
+
+        $("confidenceValue").textContent = percent(score);
+
+        const ringColor = fake ? "#b87562" : "#7f9f7b";
+        $("confidenceRing").style.background =
+            `conic-gradient(${ringColor} ${score * 360}deg, #35402f 0deg)`;
+
+        $("realBar").style.width = percent(bert.scores.REAL);
+        $("fakeBar").style.width = percent(bert.scores.FAKE);
+        $("realPct").textContent = percent(bert.scores.REAL);
+        $("fakePct").textContent = percent(bert.scores.FAKE);
+
+        $("certaintyLabel").textContent = "Model score · Not calibrated";
+        $("certaintyNote").textContent =
+            "This score reflects DistilBERT's learned patterns. " +
+            "It does not establish whether the news is true or false.";
+
+        // Keep the comparison section from implying that two models
+        // are being presented as the primary result. The HTML section
+        // will be hidden in the next small dashboard cleanup.
+        const agreement = $("modelAgreement");
+        if (agreement) {
+            agreement.textContent = "Primary visible model: DistilBERT";
         }
 
         document.querySelector(".section-title")
             .scrollIntoView({ behavior: "smooth", block: "start" });
 
-    } catch (e) {
-        $("errorMsg").textContent = e.message;
+    } catch (error) {
+        $("errorMsg").textContent = error.message;
 
     } finally {
         btn.disabled = false;
@@ -406,163 +386,6 @@ async function loadMetrics() {
     }
 }
 
-// LIVE EVIDENCE SEARCH HELPERS
-function safeLink(url) {
-    try {
-        const u = new URL(url);
-
-        return (u.protocol === "https:" || u.protocol === "http:")
-            ? u.href
-            : null;
-
-    } catch (_) {
-        return null;
-    }
-}
-
-function appendEvidenceItem(container, title, meta, url, extra) {
-    const card = document.createElement("article");
-    card.className = "evidence-item";
-
-    const h = document.createElement("b");
-    h.textContent = title || "Untitled source";
-    card.append(h);
-
-    const m = document.createElement("small");
-    m.textContent = meta || "Source metadata unavailable";
-    card.append(m);
-
-    if (extra) {
-        const e = document.createElement("p");
-        e.textContent = extra;
-        card.append(e);
-    }
-
-    const href = safeLink(url);
-
-    if (href) {
-        const a = document.createElement("a");
-        a.href = href;
-        a.target = "_blank";
-        a.rel = "noopener noreferrer";
-        a.textContent = "Open original source ↗";
-        card.append(a);
-    }
-
-    container.append(card);
-}
-
-// INVESTIGATE STORY: LIVE EVIDENCE
-$("investigateBtn").addEventListener("click", async () => {
-    const text = input.value.trim();
-    const status = $("evidenceStatus");
-    const results = $("evidenceResults");
-
-    $("emptyState").classList.add("hidden");
-    $("resultsPanel").classList.remove("hidden");
-    $("resultHint").textContent = "Live evidence search";
-
-    if (text.length < 20) {
-        $("errorMsg").textContent =
-            "Enter at least 20 characters before searching live evidence.";
-        return;
-    }
-
-    $("errorMsg").textContent = "";
-    results.replaceChildren();
-
-    status.textContent =
-        "Searching current news coverage and published fact-check records…";
-
-    const btn = $("investigateBtn");
-    btn.disabled = true;
-    btn.textContent = "Searching…";
-
-    try {
-        const res = await fetch("/api/investigate", {
-            method: "POST",
-            headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ text })
-        });
-
-        const data = await res.json();
-
-        if (!res.ok) {
-            throw new Error(data.error || "Evidence search failed.");
-        }
-
-        const summary = document.createElement("p");
-        summary.className = "evidence-verdict";
-        summary.textContent = data.assessment || "UNVERIFIED";
-        results.append(summary);
-
-        const news = data.news_search || {};
-
-        const newsHead = document.createElement("h4");
-        newsHead.textContent =
-            `Related news coverage (${news.article_count || 0})`;
-        results.append(newsHead);
-
-        (news.articles || []).forEach(a => {
-            appendEvidenceItem(
-                results,
-                a.title,
-                `${a.domain || "Unknown domain"} · ${a.published_at || "Date not supplied"} · ${a.language || "Language unknown"}`,
-                a.url
-            );
-        });
-
-        if (news.error) {
-            const e = document.createElement("p");
-            e.textContent = news.error;
-            results.append(e);
-        }
-
-        const fc = data.published_fact_checks || {};
-
-        const fcHead = document.createElement("h4");
-        fcHead.textContent =
-            `Published fact-check matches (${fc.claim_count || 0})`;
-        results.append(fcHead);
-
-        (fc.claims || []).forEach(c => {
-            (c.reviews || []).forEach(r => {
-                appendEvidenceItem(
-                    results,
-                    r.title,
-                    `${r.publisher} · ${r.review_date || "Date not supplied"} · Rating: ${r.rating}`,
-                    r.url,
-                    `Matched claim: ${c.text || "Not supplied"}`
-                );
-            });
-        });
-
-        if (!fc.available && !fc.error) {
-            const e = document.createElement("p");
-            e.textContent =
-                fc.reason || "Published fact-check lookup is not configured.";
-            results.append(e);
-        }
-
-        (data.limitations || []).forEach(t => {
-            const e = document.createElement("p");
-            e.className = "evidence-limit";
-            e.textContent = "• " + t;
-            results.append(e);
-        });
-
-        status.textContent =
-            `Search completed · Query: ${data.search_query || "—"} · News source: ${news.provider || "GDELT"}`;
-
-    } catch (e) {
-        status.textContent = e.message;
-
-    } finally {
-        btn.disabled = false;
-        btn.innerHTML = 'Search live evidence <span>⌕</span>';
-    }
-});
-
 // NOVA 3.0: SCREENSHOT UPLOAD AND BROWSER-BASED OCR
 (() => {
     const fileInput = $("screenshotInput");
@@ -581,7 +404,7 @@ $("investigateBtn").addEventListener("click", async () => {
 
     if (!fileInput || !dropzone) return;
 
-    const MAX_FILE_SIZE = 5 * 1024 * 1024;
+    const MAX_FILE_SIZE = 2 * 1024 * 1024;
     const ALLOWED_TYPES = ["image/png", "image/jpeg", "image/webp"];
 
     let previewUrl = null;
@@ -616,6 +439,7 @@ $("investigateBtn").addEventListener("click", async () => {
         if (processing) return;
 
         fileInput.value = "";
+        selectedImageFile = null;
         clearPreviewUrl();
 
         if (previewImage) previewImage.removeAttribute("src");
@@ -640,17 +464,20 @@ $("investigateBtn").addEventListener("click", async () => {
         if (!file) return;
 
         if (!ALLOWED_TYPES.includes(file.type)) {
+            selectedImageFile = null;
             showUploadError("Please choose a PNG, JPG, JPEG or WEBP image.");
             fileInput.value = "";
             return;
         }
 
         if (file.size > MAX_FILE_SIZE) {
-            showUploadError("This image is larger than 5 MB. Please choose a smaller screenshot.");
+            selectedImageFile = null;
+            showUploadError("This image is larger than 2 MB. Please choose a smaller screenshot.");
             fileInput.value = "";
             return;
         }
 
+        selectedImageFile = file;
         clearPreviewUrl();
         previewUrl = URL.createObjectURL(file);
 
@@ -825,4 +652,89 @@ $("investigateBtn").addEventListener("click", async () => {
     if (removeButton) {
         removeButton.addEventListener("click", resetUpload);
     }
+})();
+
+// NOVA 3.0: INDEPENDENT VISION-LANGUAGE MODEL ANALYSIS
+// This is contextual image analysis, not a FAKE/REAL classifier.
+(() => {
+    const button = $("analyzeVlmBtn");
+    const resultsCard = $("vlmResultsCard");
+    const output = $("vlmAnalysis");
+
+    if (!button || !resultsCard || !output) return;
+
+    button.addEventListener("click", async () => {
+        const articleText = input.value.trim();
+
+        output.textContent = "";
+
+        if (!selectedImageFile) {
+            output.textContent = "Please upload a screenshot first.";
+            resultsCard.classList.remove("hidden");
+            return;
+        }
+
+        if (articleText.length < 15) {
+            output.textContent =
+                "Please enter or extract at least 15 characters of article text first.";
+            resultsCard.classList.remove("hidden");
+            return;
+        }
+
+        const originalButtonText = button.textContent;
+        button.disabled = true;
+        button.textContent = "Analyzing image…";
+        resultsCard.classList.remove("hidden");
+        output.textContent =
+            "LFM2.5-VL is examining the uploaded image in relation to the article text. This may take a few moments…";
+
+        try {
+            const formData = new FormData();
+            formData.append("image", selectedImageFile);
+            formData.append("article_text", articleText);
+
+            const response = await fetch("/api/vlm-analyze", {
+                method: "POST",
+                body: formData
+            });
+
+            let data;
+            try {
+                data = await response.json();
+            } catch (_) {
+                throw new Error("The VLM service returned an unreadable response.");
+            }
+
+            if (!response.ok) {
+                throw new Error(
+                    data.error || data.message || "VLM image analysis failed."
+                );
+            }
+
+            const analysis =
+                data.analysis ??
+                data.result ??
+                data.output ??
+                data.response ??
+                null;
+
+            if (typeof analysis === "string" && analysis.trim()) {
+                output.textContent = analysis;
+            } else if (analysis && typeof analysis === "object") {
+                output.textContent = JSON.stringify(analysis, null, 2);
+            } else {
+                output.textContent = JSON.stringify(data, null, 2);
+            }
+
+        } catch (error) {
+            console.error("NOVA VLM analysis error:", error);
+            output.textContent =
+                `VLM analysis unavailable: ${error.message}\n\n` +
+                "Check that both the NOVA Flask app and the VLM service are running.";
+
+        } finally {
+            button.disabled = false;
+            button.textContent = originalButtonText || "Analyze with VLM";
+        }
+    });
 })();

@@ -533,3 +533,509 @@ body.dark .prediction-card, body.dark .metric-tile, body.dark .empty-state {
         height: 58px;
     }
 }
+/* ==========================================
+   NOVA 3.0 — VISION LANGUAGE MODEL PANEL
+   LFM2.5-VL-3B-MLX-6bit
+========================================== */
+
+.vlm-analysis-card {
+    margin-top: 16px;
+    padding: 23px;
+    border: 1px solid #24477a;
+    border-radius: 13px;
+    background: linear-gradient(145deg, #0b172b, #070d18);
+    box-shadow: 0 14px 38px rgba(0, 0, 0, .3);
+}
+
+.vlm-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 17px;
+}
+
+.vlm-heading h3 {
+    margin: 8px 0 6px;
+    color: #f2f6ff;
+    font-family: Manrope, sans-serif;
+    font-size: 18px;
+}
+
+.vlm-heading p {
+    margin: 0;
+    color: #91a2bf;
+    font-size: 10px;
+    line-height: 1.7;
+}
+
+.vlm-model-tag {
+    display: inline-block;
+    padding: 6px 9px;
+    border: 1px solid #315c9a;
+    border-radius: 6px;
+    background: #10254a;
+    color: #91bdff;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.vlm-analysis-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px 17px;
+    border: 1px solid #315c9a;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #17469b, #3478f6);
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.vlm-analysis-btn:hover {
+    background: #4385ff;
+    transform: translateY(-1px);
+}
+
+.vlm-analysis-btn:disabled {
+    opacity: .6;
+    cursor: wait;
+    transform: none;
+}
+
+.vlm-analysis-output {
+    margin-top: 16px;
+    padding: 17px;
+    min-height: 90px;
+    border: 1px solid #1e3354;
+    border-radius: 10px;
+    background: #060c18;
+    color: #dce7fa;
+    font-size: 11px;
+    line-height: 1.8;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.vlm-disclaimer {
+    margin-top: 12px;
+    color: #91a0ba;
+    font-size: 9px;
+    line-height: 1.7;
+}
+
+.vlm-disclaimer strong {
+    color: #a9caff;
+}
+
+@media (max-width: 600px) {
+    .vlm-analysis-card {
+        padding: 16px;
+    }
+
+    .vlm-heading {
+        flex-direction: column;
+    }
+
+    .vlm-analysis-output {
+        padding: 13px;
+    }
+}
+
+/* ==========================================
+   NOVA — CLEAN ACADEMIC DASHBOARD
+   Minimal visual refinement
+========================================== */
+
+:root {
+  --bg: #080d17;
+  --surface: #0d1421;
+  --surface2: #111b2b;
+  --ink: #e8edf5;
+  --muted: #9aa7b9;
+  --line: #202c3d;
+  --shadow: none;
+}
+
+/* Overall appearance */
+html,
+body,
+body.dark {
+  background: #080d17 !important;
+  color: #e8edf5 !important;
+}
+
+.main-area {
+  background: #080d17 !important;
+}
+
+/* Sidebar and top navigation */
+.sidebar {
+  background: #0a101b !important;
+  border-right: 1px solid #202c3d !important;
+  box-shadow: none !important;
+}
+
+.topbar {
+  background: #080d17 !important;
+  border-bottom: 1px solid #202c3d !important;
+  box-shadow: none !important;
+}
+
+/* Cards — flatter and calmer */
+.input-card,
+.detail-card,
+.stats-card,
+.prediction-card,
+.metric-tile,
+.status-card,
+.empty-state,
+.about-hero,
+.side-note-card {
+  background: #0d1421 !important;
+  border: 1px solid #202c3d !important;
+  border-radius: 12px !important;
+  box-shadow: none !important;
+}
+
+/* Remove excessive visual effects */
+* {
+  text-shadow: none !important;
+}
+
+.brand-mark,
+.note-orb,
+.detail-icon,
+.empty-icon {
+  box-shadow: none !important;
+}
+
+/* More subtle headings */
+.page-heading h1 {
+  font-size: clamp(30px, 3vw, 40px) !important;
+  letter-spacing: -1.2px !important;
+}
+
+.page-heading h1 em {
+  color: #83aef0 !important;
+}
+
+.page-heading p,
+.card-head p,
+.detail-heading p {
+  color: #9aa7b9 !important;
+  line-height: 1.7 !important;
+}
+
+/* Simpler section labels */
+.overline,
+.step-tag,
+.side-label {
+  letter-spacing: 1.2px !important;
+  color: #8796aa !important;
+}
+
+/* Inputs */
+.textarea-wrap {
+  background: #090f19 !important;
+  border: 1px solid #263449 !important;
+  box-shadow: none !important;
+}
+
+.textarea-wrap:focus-within {
+  border-color: #547eb9 !important;
+}
+
+.textarea-wrap textarea {
+  color: #e8edf5 !important;
+}
+
+/* Buttons */
+.primary-btn {
+  background: #356db8 !important;
+  box-shadow: none !important;
+  border-radius: 8px !important;
+}
+
+.primary-btn:hover {
+  background: #447fc9 !important;
+}
+
+.secondary-btn,
+.sample-chip {
+  box-shadow: none !important;
+  border-radius: 8px !important;
+}
+
+/* Navigation */
+.nav-link {
+  border-radius: 8px !important;
+}
+
+.nav-link.active {
+  background: #17263b !important;
+  color: #a9c9f5 !important;
+}
+
+/* Results and statistics */
+.confidence-ring {
+  box-shadow: none !important;
+}
+
+.bar-track {
+  background: #263448 !important;
+}
+
+.bar-track i {
+  background: #6495d6 !important;
+}
+
+.signal-row,
+.flag-row,
+.checks-list > div,
+.evidence-item,
+.metric-guide > div,
+.pipeline > div,
+.roadmap-grid > div,
+.research-facts > div {
+  background: #111b2b !important;
+  border-color: #263449 !important;
+  box-shadow: none !important;
+}
+
+/* Reduce decorative clutter */
+.heading-chip,
+.sparkle {
+  opacity: 0.65;
+}
+
+.detail-icon {
+  opacity: 0.7;
+}
+
+/* More consistent spacing */
+.input-card,
+.detail-card,
+.stats-card {
+  padding: 22px !important;
+}
+
+.detail-grid,
+.hero-grid {
+  gap: 18px !important;
+}
+
+/* Footer */
+footer {
+  border-color: #202c3d !important;
+  color: #8492a5 !important;
+}
+
+/* Subtle scrollbars */
+* {
+  scrollbar-color: #35445a #0a101b;
+}
+.hero-grid { grid-template-columns: 1fr; }
+
+
+/* NOVA results: compact explanation cards */
+.signal-list,
+.flags-list {
+    margin-top: 10px;
+    gap: 6px;
+}
+
+.signal-row,
+.flag-row {
+    padding: 7px 9px;
+}
+
+.flag-row small {
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Compact evidence checklist */
+.checks-list {
+    display: grid;
+    gap: 7px;
+    margin-top: 12px;
+}
+
+.check-row {
+    padding: 9px 11px;
+    border-radius: 9px;
+}
+
+.check-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.check-head b {
+    font-size: 10px;
+}
+
+.check-status {
+    font-size: 8px;
+    white-space: nowrap;
+}
+
+.check-row small {
+    display: block;
+    font-size: 9px;
+    line-height: 1.4;
+    margin-top: 4px;
+}
+
+
+/* Compact live evidence results */
+.live-evidence-card {
+    padding: 16px 18px;
+}
+
+.evidence-status {
+    margin-top: 12px;
+    padding: 9px 11px;
+    border-radius: 8px;
+    background: #20271b;
+    color: #b9c79c;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.evidence-results {
+    margin-top: 12px;
+}
+
+.evidence-results h4 {
+    margin: 14px 0 8px;
+    font-size: 11px;
+}
+
+.evidence-results p {
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.evidence-results a {
+    font-size: 10px;
+}
+
+.evidence-verdict {
+    font-weight: 700;
+    letter-spacing: .4px;
+}
+
+.evidence-limit {
+    color: #a0a895;
+    font-size: 9px !important;
+}
+
+
+/* NOVA 3.0 — horizontal top navigation */
+.sidebar {
+    display: none !important;
+}
+
+.main-area {
+    margin-left: 0 !important;
+    max-width: 100% !important;
+    width: 100%;
+    padding: 0 48px;
+}
+
+.topbar {
+    height: 76px;
+    margin: 0 -48px;
+    padding: 0 48px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    background: #080d19 !important;
+    border-bottom: 1px solid #1d2b45 !important;
+}
+
+.topbar .brand {
+    margin: 0;
+    flex-shrink: 0;
+    color: #f4f7ff !important;
+}
+
+.top-nav {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-right: auto;
+}
+
+.top-nav .nav-link {
+    height: 38px;
+    margin: 0;
+    padding: 0 15px;
+    border-radius: 8px;
+    background: transparent;
+    color: #9aaaca !important;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.top-nav .nav-link:hover,
+.top-nav .nav-link.active {
+    background: #10254a !important;
+    color: #8dbaff !important;
+}
+
+.top-actions {
+    flex-shrink: 0;
+}
+
+.mobile-menu,
+.sidebar-bottom,
+.side-label {
+    display: none !important;
+}
+
+@media (max-width: 760px) {
+    .main-area {
+        padding: 0 16px;
+    }
+
+    .topbar {
+        margin: 0 -16px;
+        padding: 12px 16px;
+        height: auto;
+        min-height: 66px;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .topbar .brand {
+        margin: 0;
+    }
+
+    .top-nav {
+        order: 3;
+        width: 100%;
+        margin: 0;
+    }
+
+    .top-nav .nav-link {
+        flex: 1;
+        padding: 0 8px;
+        font-size: 11px;
+    }
+
+    .top-actions {
+        margin-left: auto;
+    }
+}
